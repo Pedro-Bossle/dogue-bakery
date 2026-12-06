@@ -15,212 +15,202 @@
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Dogue Bakery – Confeitaria Pet","description":"Confeitaria pet: bolos, docinhos, petiscos e kits de festa para cães e gatos. 100% natural e sem glúten.","image":"logo.png","logo":"logo.png","telephone":"+55 54 99193-2316","email":"doguebakery@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Rua Doutor Antônio Casagrande, 487","postalCode":"95013-070","addressLocality":"Caxias do Sul","addressRegion":"RS","addressCountry":"BR"},"areaServed":"Caxias do Sul e região","sameAs":["https://www.instagram.com/doguebakery/","https://www.facebook.com/doguebakery"]}</script>
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <style>
 :root{
---amarelo:#FEC629;--amarelo-2:#FFC62A;--amarelo-cl:#FFE8A3;
---vermelho:#EF4B43;--vermelho-esc:#B22D2F;
---turquesa:#3A9995;--turquesa-cl:#33BDB1;
---ceu:#CDE9F7;--ceu-2:#B7EDFF;
---papel:#FFFBF0;--tinta:#2E3B40;--tinta-2:#5B6A70;
+/* Identidade da marca em tons suaves; cores fortes só em botões e detalhes */
+--amarelo:#F2C24B;--amarelo-suave:#FBEFCB;--amarelo-fundo:#FDF8EA;
+--vermelho:#D9554E;--vermelho-txt:#B8433C;--vermelho-suave:#FBE9E6;
+--turquesa:#2B7F7B;--turquesa-hover:#246C69;--turquesa-suave:#E3F1EF;
+--ceu:#EAF4F8;--ceu-2:#D7EAF2;
+--fundo:#FAF8F4;--branco:#FFFFFF;
+--tinta:#2E3B40;--tinta-2:#55646A;--linha:rgba(46,59,64,.10);--linha-2:rgba(46,59,64,.16);
+--sombra:0 1px 2px rgba(46,59,64,.05),0 6px 20px rgba(46,59,64,.06);
 --disp:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;
---sans:"Figtree",system-ui,sans-serif;
---sombra:3px 3px 0 var(--tinta);
---r:22px;
+--sans:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+--r:18px;
 --safe-b:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
-body{font-family:var(--sans);background:var(--papel);color:var(--tinta);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:var(--sans);background:var(--fundo);color:var(--tinta);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
+strong{font-weight:700}
 :focus-visible{outline:3px solid var(--turquesa);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-.chip{display:inline-block;font:700 .74rem/1.2 var(--sans);border:1.5px dashed currentColor;border-radius:8px;padding:5px 9px;color:var(--vermelho-esc);background:rgba(255,255,255,.6)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.chip{display:inline-block;font:700 .8125rem/1.3 var(--sans);border:1px dashed currentColor;border-radius:8px;padding:4px 9px;color:var(--vermelho-txt);background:var(--branco)}
 
-/* Títulos com sombra dura, como o contorno do logo */
-.h{font:400 clamp(2.1rem,7vw,3.6rem)/1.02 var(--disp);letter-spacing:-.01em;color:#fff;text-shadow:var(--sombra);-webkit-text-stroke:1px var(--tinta);paint-order:stroke fill}
-.h.ink{color:var(--tinta);text-shadow:none;-webkit-text-stroke:0}
-.h .y{color:var(--amarelo)}
-.h .t{color:var(--turquesa-cl)}
-.h .r{color:var(--vermelho)}
-.lede{font-size:1.06rem;color:var(--tinta-2);max-width:56ch}
-.sec{padding:72px 0;position:relative}
-.sec-head{margin-bottom:32px;display:flex;flex-direction:column;gap:12px}
+/* Fonte decorativa só nos títulos curtos (h1/h2) */
+.h{font:400 clamp(2rem,6.4vw,3.25rem)/1.08 var(--disp);letter-spacing:.005em;color:var(--tinta)}
+.h .y,.h .t{padding:0 .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.h .y{background:linear-gradient(transparent 58%,var(--amarelo-suave) 58%,var(--amarelo-suave) 92%,transparent 92%)}
+.h .t{color:var(--turquesa);background:linear-gradient(transparent 58%,var(--turquesa-suave) 58%,var(--turquesa-suave) 92%,transparent 92%)}
+.lede{font-size:1.0625rem;color:var(--tinta-2);max-width:58ch}
+.sec{padding:88px 0;position:relative}
+.sec-head{margin-bottom:36px;display:flex;flex-direction:column;gap:14px}
 
-/* Babado de forminha entre seções */
-.babado{position:relative}
-.babado::after{
-content:"";position:absolute;left:0;right:0;bottom:-17px;height:18px;z-index:2;pointer-events:none;
-background:radial-gradient(circle at 14px 0,var(--bab) 13px,transparent 13.5px) 0 0/28px 18px repeat-x;
-}
-
-/* Botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:2.5px solid var(--tinta);font:800 1rem/1 var(--sans);text-decoration:none;box-shadow:var(--sombra);transition:transform .12s,box-shadow .12s;cursor:pointer;white-space:nowrap}
-.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--tinta)}
-.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--tinta)}
+/* Botões: sem contorno grosso; só transform no hover */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1px solid transparent;font:700 1rem/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
 .btn svg{width:22px;height:22px;flex:none}
 .btn-wa{background:var(--turquesa);color:#fff}
+.btn-wa:hover{background:var(--turquesa-hover)}
 .btn-am{background:var(--amarelo);color:var(--tinta)}
-.btn-br{background:#fff;color:var(--tinta)}
+.btn-br{background:var(--branco);color:var(--tinta);border-color:var(--linha-2)}
 
-/* Topo */
-.top{position:sticky;top:0;z-index:50;background:rgba(255,251,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:2px solid var(--tinta)}
-.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+/* Topo: fundo sólido (sem blur) */
+.top{position:sticky;top:0;z-index:50;background:var(--fundo);border-bottom:1px solid var(--linha)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
-.brand img{width:46px;height:46px}
-.brand b{font:400 1.25rem/1 var(--disp);letter-spacing:.01em}
-.brand small{display:block;font-size:.72rem;font-weight:700;color:var(--turquesa);margin-top:2px}
-.nav{display:none;gap:4px}
-.nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:8px 12px;border-radius:999px}
-.nav a:hover{background:var(--amarelo-cl)}
-.top .btn{min-height:42px;padding:0 16px;font-size:.9rem;box-shadow:2px 2px 0 var(--tinta)}
+.brand img{width:44px;height:44px}
+.brand b{font:400 1.2rem/1 var(--disp)}
+.brand small{display:block;font-size:.8125rem;font-weight:700;color:var(--turquesa);margin-top:3px}
+.nav{display:none;gap:2px}
+.nav a{text-decoration:none;font-weight:700;font-size:1rem;padding:8px 12px;border-radius:999px;color:var(--tinta-2)}
+.nav a:hover{color:var(--tinta);background:var(--ceu)}
+.top .btn{min-height:44px;padding:0 16px;font-size:.9375rem}
 .top .btn span{display:none}
 
 /* Hero */
-.hero{--bab:var(--ceu);background:var(--ceu);padding:36px 0 64px;overflow:hidden}
-.hero .wrap{display:grid;gap:28px;align-items:center}
-.hero .sol{display:none;position:absolute;border-radius:50%;background:var(--amarelo);z-index:0}
-.hero-art::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:var(--amarelo);z-index:-1}
-.hero .trilha{position:absolute;left:-20px;bottom:40px;width:340px;opacity:.7;z-index:0}
-.hero-txt{position:relative;z-index:1;display:flex;flex-direction:column;gap:18px}
-.hero h1{font-size:clamp(2.5rem,10.5vw,4.6rem)}
-.hero .lede{color:var(--tinta);font-weight:500}
+.hero{position:relative;background:var(--ceu);padding:40px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;gap:32px;align-items:center}
+.hero .sol{display:none;position:absolute;border-radius:50%;background:var(--amarelo-suave);z-index:0}
+.hero-txt{position:relative;z-index:1;display:flex;flex-direction:column;gap:20px}
+.hero h1{font-size:clamp(2.35rem,9.5vw,4.1rem)}
+.hero .lede{color:var(--tinta);font-size:1.125rem}
 .hero .btns{display:flex;flex-wrap:wrap;gap:12px}
-.hero-art{position:relative;z-index:1;justify-self:center;width:min(380px,76vw);aspect-ratio:1;margin:28px 0 12px}
-.hero-art .bolo{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:4px solid var(--tinta);box-shadow:8px 8px 0 var(--vermelho)}
+.hero-art{position:relative;z-index:1;justify-self:center;width:min(370px,76vw);aspect-ratio:1;margin:28px 0 8px}
+.hero-art::before{content:"";position:absolute;inset:-12%;border-radius:50%;background:var(--amarelo-suave);z-index:-1}
+.hero-art .bolo{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:6px solid var(--branco);box-shadow:var(--sombra)}
 .hero-art .bolo img{width:100%;height:100%;object-fit:cover}
-.hero-art .selo{position:absolute;left:-6%;bottom:-6%;width:46%;filter:drop-shadow(3px 4px 0 rgba(46,59,64,.35));animation:bob 5s ease-in-out infinite}
-.hero-art .tag{position:absolute;right:-4%;top:6%;background:var(--vermelho);color:#fff;font:400 1.05rem/1.05 var(--disp);padding:12px 14px;border-radius:16px;border:2.5px solid var(--tinta);transform:rotate(8deg);box-shadow:var(--sombra);text-align:center}
-@keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
+.hero-art .selo{position:absolute;left:-6%;bottom:-6%;width:42%}
+.hero-art .tag{position:absolute;right:-2%;top:6%;background:#C2463F;color:#fff;font:700 .9375rem/1.25 var(--sans);padding:10px 14px;border-radius:14px;transform:rotate(6deg);box-shadow:var(--sombra);text-align:center}
 
 /* Selos */
-.selos{background:var(--tinta);color:#fff;padding:30px 0 26px}
-.selos ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
-.selos li{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.92rem;line-height:1.2}
-.selos li i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo);color:var(--tinta)}
+.selos{background:var(--branco);border-bottom:1px solid var(--linha);padding:28px 0}
+.selos ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.selos li{display:flex;align-items:center;gap:12px;font-weight:700;font-size:.9375rem;line-height:1.3}
+.selos li i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo-suave);color:var(--tinta)}
 .selos li i svg{width:22px;height:22px}
 
 /* Cardápio */
-.cardapio{--bab:var(--papel)}
-.cardapio .h{color:var(--amarelo)}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 12px;margin:0 -4px 8px;scrollbar-width:none;scroll-snap-type:x proximity}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 14px;margin:0 -2px 12px;scrollbar-width:none;scroll-snap-type:x proximity}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--tinta);background:#fff;font:700 .92rem/1 var(--sans);color:var(--tinta);cursor:pointer;transition:background .15s}
-.tabs button:hover{background:var(--amarelo-cl)}
-.tabs button[aria-selected=true]{background:var(--tinta);color:var(--amarelo);box-shadow:2px 2px 0 var(--vermelho)}
+.tabs button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--linha-2);background:var(--branco);font:700 .9375rem/1 var(--sans);color:var(--tinta-2);cursor:pointer}
+.tabs button:hover{color:var(--tinta)}
+.tabs button[aria-selected=true]{background:var(--tinta);border-color:var(--tinta);color:#fff}
 .no-js .tabs{display:none}
 .js .painel:not(.on){display:none}
-.no-js .painel{margin-bottom:40px}
-.painel{display:grid;gap:22px}
-.painel-fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.painel-fotos figure{position:relative;border-radius:18px;overflow:hidden;border:2.5px solid var(--tinta);background:#fff;aspect-ratio:1}
-.painel-fotos figure img{width:100%;height:100%;object-fit:cover}
-.painel-fotos figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.94);font-size:.74rem;font-weight:700;padding:3px 8px;border-radius:8px;border:1.5px solid var(--tinta)}
-.vitrine{background:#fff;border:2.5px solid var(--tinta);border-radius:var(--r);padding:20px 18px;box-shadow:6px 6px 0 var(--amarelo)}
-.vitrine + .vitrine{margin-top:18px}
-.vitrine h3{font:400 1.45rem/1.1 var(--disp);color:var(--vermelho);margin-bottom:4px}
-.vitrine .desc{font-size:.9rem;color:var(--tinta-2);margin-bottom:12px}
+.no-js .painel{margin-bottom:48px}
+.painel{display:grid;gap:24px}
+.painel-fotos{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.painel-fotos figure{display:flex;flex-direction:column;gap:8px}
+.painel-fotos figure img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:var(--ceu)}
+.painel-fotos figcaption{font-size:.875rem;font-weight:700;color:var(--tinta-2);padding-left:2px}
+.vitrine{background:var(--branco);border:1px solid var(--linha);border-radius:var(--r);padding:24px 20px;box-shadow:var(--sombra)}
+.vitrine + .vitrine{margin-top:20px}
+.vitrine h3{font:700 1.25rem/1.25 var(--sans);color:var(--tinta);margin-bottom:6px}
+.vitrine .desc{font-size:.9375rem;color:var(--tinta-2);margin-bottom:12px}
 .precos{list-style:none;display:flex;flex-direction:column}
-.precos li{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dashed rgba(46,59,64,.18)}
+.precos li{display:flex;align-items:baseline;gap:8px;padding:11px 0;border-bottom:1px solid var(--linha)}
 .precos li:last-child{border-bottom:0}
 .precos .n{font-weight:700}
-.precos .n small{display:block;font-weight:500;color:var(--tinta-2);font-size:.84rem;line-height:1.35}
-.precos .pts{flex:1;min-width:16px;border-bottom:2px dotted rgba(46,59,64,.35);transform:translateY(-4px)}
-.precos .p{font-weight:800;color:var(--tinta);white-space:nowrap;font-variant-numeric:tabular-nums}
-.precos .p em{font-style:normal;font-weight:600;font-size:.8rem;color:var(--tinta-2)}
-.sabores{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.sabores span{font-size:.82rem;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--ceu);border:1.5px solid rgba(46,59,64,.25)}
-.nota{font-size:.82rem;color:var(--tinta-2);margin-top:12px;padding-left:12px;border-left:3px solid var(--amarelo)}
-.cores{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.cores i{width:22px;height:22px;border-radius:50%;border:2px solid var(--tinta)}
-.subt{font:800 .8rem/1 var(--sans);color:var(--turquesa);margin:16px 0 4px}
+.precos .n small{display:block;font-weight:400;color:var(--tinta-2);font-size:.9375rem;line-height:1.45}
+.precos .pts{flex:1;min-width:16px;border-bottom:1px dotted var(--linha-2);transform:translateY(-5px)}
+.precos .p{font-weight:700;color:var(--vermelho-txt);white-space:nowrap;font-variant-numeric:tabular-nums}
+.precos .p em{font-style:normal;font-weight:400;font-size:.875rem;color:var(--tinta-2)}
+.sabores{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sabores span{font-size:.9375rem;padding:5px 12px;border-radius:999px;background:var(--ceu)}
+.nota{font-size:.9375rem;color:var(--tinta-2);margin-top:14px;padding:10px 14px;border-radius:12px;background:var(--amarelo-fundo)}
+.cores{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.cores i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(46,59,64,.25)}
+.subt{font:700 .875rem/1.2 var(--sans);color:var(--turquesa);margin:18px 0 4px}
 
 /* Kit festa */
-.kits{--bab:var(--amarelo);background:var(--amarelo)}
-.kits .lede{color:var(--tinta)}
-.kit-grid{display:grid;gap:18px}
-.kit{position:relative;background:var(--papel);border:2.5px solid var(--tinta);border-radius:var(--r);overflow:hidden;box-shadow:6px 6px 0 var(--tinta);display:flex;flex-direction:column}
-.kit-top{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--ceu);border-bottom:2.5px solid var(--tinta)}
-.kit-top img{width:72px;height:72px;border-radius:16px;object-fit:cover;border:2px solid var(--tinta);flex:none;background:#fff}
-.kit-top h3{font:400 1.4rem/1.05 var(--disp)}
-.kit-top .pets{display:inline-block;margin-top:6px;font-size:.78rem;font-weight:800;color:#fff;background:var(--vermelho);border:1.5px solid var(--tinta);border-radius:999px;padding:3px 10px}
-.kit.gato .kit-top{background:#FFE0DE}
-.kit-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:14px;flex:1}
-.kit ul.itens{list-style:none;display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.95rem}
-.kit ul.itens li{display:flex;gap:8px;align-items:flex-start}
-.kit ul.itens li::before{content:"";flex:none;width:9px;height:9px;margin-top:8px;border-radius:50%;background:var(--turquesa);box-shadow:0 0 0 2px var(--tinta)}
-.kit .valores{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:auto}
-.kit .valores div{background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:8px 10px;text-align:center}
-.kit .valores small{display:block;font-size:.74rem;font-weight:700;color:var(--tinta-2)}
-.kit .valores b{font:400 1.35rem/1.1 var(--disp);color:var(--vermelho)}
-.kit .btn{min-height:46px;font-size:.92rem;box-shadow:2px 2px 0 var(--tinta)}
-.kit-notas{display:grid;gap:14px;margin-top:26px}
-.kit-notas .vitrine{box-shadow:6px 6px 0 var(--tinta)}
+.kits{background:var(--amarelo-fundo)}
+.kit-grid{display:grid;gap:20px}
+.kit{background:var(--branco);border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column}
+.kit-top{display:flex;align-items:center;gap:14px;padding:18px 20px 0}
+.kit-top img{width:68px;height:68px;border-radius:14px;object-fit:cover;flex:none;background:var(--ceu)}
+.kit-top h3{font:700 1.25rem/1.2 var(--sans)}
+.kit-top .pets{display:inline-block;margin-top:6px;font-size:.8125rem;font-weight:700;color:var(--vermelho-txt);background:var(--vermelho-suave);border-radius:999px;padding:3px 10px}
+.kit-body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:16px;flex:1}
+.kit ul.itens{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:1rem}
+.kit ul.itens li{display:flex;gap:10px;align-items:flex-start}
+.kit ul.itens li::before{content:"";flex:none;width:7px;height:7px;margin-top:10px;border-radius:50%;background:var(--turquesa)}
+.kit .nota{margin:0}
+.kit .valores{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin-top:auto}
+.kit .valores div{background:var(--fundo);border-radius:12px;padding:10px;text-align:center}
+.kit .valores small{display:block;font-size:.8125rem;color:var(--tinta-2)}
+.kit .valores b{font:700 1.3rem/1.2 var(--sans);color:var(--vermelho-txt)}
+.kit .btn{min-height:48px;font-size:.9375rem}
+.kit-notas{display:grid;gap:20px;margin-top:28px}
 
 /* Como pedir */
-.passos{--bab:var(--ceu);background:var(--ceu)}
+.passos{background:var(--ceu)}
 .passos ol{list-style:none;display:grid;gap:16px;counter-reset:p}
-.passos li{counter-increment:p;position:relative;background:#fff;border:2.5px solid var(--tinta);border-radius:var(--r);padding:20px 18px 18px 74px;box-shadow:5px 5px 0 var(--turquesa)}
-.passos li::before{content:counter(p);position:absolute;left:16px;top:16px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo);border:2.5px solid var(--tinta);font:400 1.4rem/1 var(--disp)}
-.passos li h3{font-size:1.1rem;font-weight:800;margin-bottom:4px}
-.passos li p{color:var(--tinta-2);font-size:.95rem}
+.passos li{counter-increment:p;position:relative;background:var(--branco);border-radius:var(--r);padding:22px 20px 20px 76px;box-shadow:var(--sombra)}
+.passos li::before{content:counter(p);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo);font:700 1.15rem/1 var(--sans);color:var(--tinta)}
+.passos li h3{font-size:1.125rem;font-weight:700;margin-bottom:4px}
+.passos li p{color:var(--tinta-2);font-size:1rem}
 .passos li strong{color:var(--tinta)}
 
 /* Sobre */
-.sobre .wrap{display:grid;gap:28px;align-items:center}
-.sobre .foto{position:relative;aspect-ratio:4/5;max-width:420px;border-radius:200px 200px var(--r) var(--r);border:3px dashed var(--tinta-2);background:repeating-linear-gradient(-45deg,#fff 0 12px,var(--ceu) 12px 24px);display:flex;align-items:flex-end;justify-content:center;padding:20px}
-.sobre .foto img.logo-mini{position:absolute;top:24px;left:50%;transform:translateX(-50%);width:58%}
-.sobre-txt{display:flex;flex-direction:column;gap:16px}
-.sobre-txt .h{color:var(--vermelho)}
-.sobre-txt p{font-size:1.04rem}
-.balao{position:relative;background:var(--tinta);color:#fff;border-radius:22px;padding:18px 20px;font:400 1.3rem/1.2 var(--disp);max-width:30ch}
-.balao::after{content:"";position:absolute;left:34px;bottom:-14px;border:14px solid transparent;border-top-color:var(--tinta);border-bottom:0}
-.balao span{color:var(--amarelo)}
+.sobre .wrap{display:grid;gap:32px;align-items:center}
+.sobre .foto{position:relative;aspect-ratio:4/5;max-width:400px;width:100%;border-radius:200px 200px var(--r) var(--r);background:var(--ceu);display:flex;align-items:flex-end;justify-content:center;padding:22px}
+.sobre .foto img.logo-mini{position:absolute;top:26px;left:50%;transform:translateX(-50%);width:56%}
+.sobre-txt{display:flex;flex-direction:column;gap:18px}
+.sobre-txt p{font-size:1.0625rem}
+.balao{position:relative;background:var(--vermelho-suave);color:var(--tinta);border-radius:18px;padding:18px 20px;font-weight:700;font-size:1.125rem;line-height:1.45;max-width:34ch}
+.balao::after{content:"";position:absolute;left:32px;bottom:-12px;border:12px solid transparent;border-top-color:var(--vermelho-suave);border-bottom:0}
+.balao span{color:var(--vermelho-txt)}
 
 /* Instagram */
-.insta{--bab:var(--papel);background:#fff;border-block:2.5px solid var(--tinta)}
-.insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:22px}
-.insta-grid a{position:relative;aspect-ratio:1;overflow:hidden;border-radius:12px}
-.insta-grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
-.insta-grid a:hover img{transform:scale(1.05)}
+.insta{background:var(--branco);border-block:1px solid var(--linha)}
+.insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:24px}
+.insta-grid a{aspect-ratio:1;overflow:hidden;border-radius:12px;background:var(--ceu)}
+.insta-grid img{width:100%;height:100%;object-fit:cover}
 .insta .btns{display:flex;flex-wrap:wrap;gap:12px}
-.insta .handle{font:400 clamp(1.8rem,7vw,2.8rem)/1 var(--disp);color:var(--turquesa);text-decoration:none}
+.insta .handle{font:400 clamp(1.8rem,6.5vw,2.6rem)/1.1 var(--disp);color:var(--turquesa);text-decoration:none}
 
 /* Contato */
-.contato .wrap{display:grid;gap:18px}
-.ct{background:#fff;border:2.5px solid var(--tinta);border-radius:var(--r);padding:22px 20px;box-shadow:6px 6px 0 var(--vermelho)}
-.ct h3{font:400 1.4rem/1.1 var(--disp);margin-bottom:12px}
+.contato .wrap{display:grid;gap:20px}
+.ct{background:var(--branco);border:1px solid var(--linha);border-radius:var(--r);padding:24px 22px;box-shadow:var(--sombra)}
+.ct h3{font:700 1.25rem/1.2 var(--sans);margin-bottom:12px}
 .ct .linhas{display:flex;flex-direction:column}
-.ct .linhas > *{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(46,59,64,.2);text-decoration:none;font-weight:600}
+.ct .linhas > *{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--linha);text-decoration:none;font-weight:700}
 .ct .linhas > *:last-child{border-bottom:0}
-.ct .linhas span{color:var(--tinta-2);font-weight:500;text-align:right}
+.ct .linhas span{color:var(--tinta-2);font-weight:400;text-align:right;overflow-wrap:anywhere}
 .ct .linhas a:hover span{color:var(--turquesa)}
-.ct address{font-style:normal;font-size:1.05rem;font-weight:600;line-height:1.5}
-.ct .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.ct .btn{min-height:46px;font-size:.92rem;box-shadow:2px 2px 0 var(--tinta)}
-.ct .obs{font-size:.88rem;color:var(--tinta-2);margin-top:12px}
+.ct address{font-style:normal;font-size:1.0625rem;line-height:1.6}
+.ct .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ct .btn{min-height:48px;font-size:.9375rem}
+.ct .obs{font-size:1rem;color:var(--tinta-2);margin-top:12px}
 
-/* CTA final */
-.cta{background:var(--vermelho);color:#fff;text-align:center;padding:70px 0 80px;border-top:2.5px solid var(--tinta);overflow:hidden;position:relative}
-.cta .h{font-size:clamp(2.3rem,9vw,4.2rem);color:var(--amarelo)}
-.cta p{font-size:1.08rem;margin:14px auto 26px;max-width:44ch;font-weight:500}
-.cta .btn-wa{font-size:1.08rem;min-height:58px;padding:0 30px}
-.cta .num{display:block;margin-top:14px;font-weight:700;opacity:.9}
+/* CTA final: cartão em tom suave, sem bloco de vermelho puro */
+.cta{padding:24px 0 96px}
+.cta .wrap{background:var(--vermelho-suave);border-radius:28px;text-align:center;padding:56px 24px}
+.cta .h{font-size:clamp(2rem,7vw,3.4rem)}
+.cta p{font-size:1.0625rem;color:var(--tinta-2);margin:14px auto 26px;max-width:44ch}
+.cta .btn-wa{font-size:1.0625rem;min-height:56px;padding:0 30px}
+.cta .num{display:block;margin-top:14px;font-weight:700;color:var(--tinta-2)}
 
-footer{background:var(--tinta);color:rgba(255,255,255,.78);font-size:.85rem;padding:30px 0 calc(100px + var(--safe-b))}
+footer{background:var(--tinta);color:rgba(255,255,255,.82);font-size:.9375rem;padding:32px 0 calc(100px + var(--safe-b))}
 footer .wrap{display:flex;flex-direction:column;gap:8px}
 footer a{color:#fff}
-footer .chip{color:var(--amarelo);background:none;font-size:.72rem}
-footer .credit{opacity:.75}
+footer .chip{color:var(--amarelo);background:none;border-color:rgba(242,194,75,.6)}
 
 /* WhatsApp flutuante */
-.wa-float{position:fixed;right:16px;bottom:calc(16px + var(--safe-b));z-index:60;display:flex;align-items:center;gap:10px;background:var(--turquesa);color:#fff;text-decoration:none;border:2.5px solid var(--tinta);border-radius:999px;padding:8px 18px 8px 8px;box-shadow:var(--sombra);font-weight:800;font-size:.92rem}
+.wa-float{position:fixed;right:16px;bottom:calc(16px + var(--safe-b));z-index:60;display:flex;align-items:center;gap:10px;background:var(--turquesa);color:#fff;text-decoration:none;border-radius:999px;padding:8px 18px 8px 8px;box-shadow:0 6px 18px rgba(46,59,64,.22);font-weight:700;font-size:.9375rem;transition:transform .15s ease}
+.wa-float:hover{transform:translateY(-2px)}
 .wa-float i{width:40px;height:40px;border-radius:50%;background:#fff;color:#25A244;display:grid;place-items:center}
 .wa-float i svg{width:24px;height:24px}
-.wa-float small{display:block;font-weight:600;font-size:.74rem;opacity:.9}
+.wa-float small{display:block;font-weight:400;font-size:.8125rem;opacity:.92}
 
 @media (max-width:639px){
 .wa-float{padding:6px;bottom:calc(14px + var(--safe-b));right:14px}
@@ -237,29 +227,29 @@ footer .credit{opacity:.75}
 .passos ol{grid-template-columns:1fr 1fr}
 }
 @media (min-width:900px){
-.wrap{width:min(1160px,100% - 64px)}
-.sec{padding:104px 0}
+.wrap{width:min(1120px,100% - 64px)}
+.sec{padding:128px 0}
 .nav{display:flex}
 .top .btn span{display:inline}
-.hero{padding:56px 0 96px}
-.hero .wrap{grid-template-columns:1.15fr 1fr;gap:48px}
-.hero .sol{display:block;right:-140px;top:-160px;width:620px;aspect-ratio:1}
+.hero{padding:72px 0 104px}
+.hero .wrap{grid-template-columns:1.15fr 1fr;gap:56px}
+.hero .sol{display:block;right:-140px;top:-160px;width:600px;aspect-ratio:1}
 .hero-art::before{display:none}
+.hero-art{width:min(420px,100%)}
 .hero-art .selo{left:-12%}
-.hero-art{width:min(430px,100%)}
-.painel{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start}
-.painel-fotos{grid-template-columns:1fr 1fr;position:sticky;top:90px}
-.kit-grid{grid-template-columns:repeat(3,1fr)}
+.painel{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:start}
+.painel-fotos{grid-template-columns:1fr 1fr}
+.kit-grid{grid-template-columns:repeat(3,1fr);gap:24px}
 .passos ol{grid-template-columns:repeat(4,1fr)}
-.sobre .wrap{grid-template-columns:.8fr 1.2fr;gap:56px}
-.contato .wrap{grid-template-columns:1.1fr 1fr}
+.sobre .wrap{grid-template-columns:.8fr 1.2fr;gap:64px}
+.contato .wrap{grid-template-columns:1.1fr 1fr;gap:24px}
+.cta .wrap{padding:80px 40px}
 .wa-float{right:24px;bottom:24px}
 footer{padding-bottom:40px}
 footer .wrap{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center}
 }
 @media (prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-*,*::before,*::after{animation:none!important;transition:none!important}
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
 </head>
@@ -279,7 +269,7 @@ html{scroll-behavior:auto}
 <header class="top">
 <div class="wrap">
 <a class="brand" href="#topo" aria-label="Dogue Bakery, início">
-<img src="logo.png" alt="" width="46" height="46">
+<img src="logo-96.webp" alt="" width="44" height="44" decoding="async">
 <span><b>Dogue Bakery</b><small>Confeitaria Pet</small></span>
 </a>
 <nav class="nav" aria-label="Seções">
@@ -294,9 +284,8 @@ html{scroll-behavior:auto}
 
 <main id="topo">
 <!-- Hero -->
-<section class="hero babado">
+<section class="hero">
 <div class="sol" aria-hidden="true"></div>
-<svg class="trilha" viewBox="0 0 340 120" aria-hidden="true"><path d="M2 110 C 80 20, 160 130, 230 50 S 320 10, 338 30" fill="none" stroke="#2E3B40" stroke-width="2.5" stroke-dasharray="8 9" stroke-linecap="round"/></svg>
 <div class="wrap">
 <div class="hero-txt">
 <h1 class="h">Festa boa tem <span class="y">bolo</span> que o <span class="t">pet</span> pode comer.</h1>
@@ -307,8 +296,8 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="hero-art">
-<div class="bolo"><img src="fotos/bolo-aniversario.jpg" alt="Bolo pet de aniversário com cobertura colorida e topper personalizado de 11 anos" width="528" height="528" fetchpriority="high"></div>
-<img class="selo" src="logo.png" alt="Logo da Dogue Bakery" width="640" height="640">
+<div class="bolo"><img decoding="async" src="fotos/bolo-aniversario.webp" alt="Bolo pet de aniversário com cobertura colorida e topper personalizado de 11 anos" width="528" height="528" fetchpriority="high"></div>
+<img class="selo" src="logo-480.webp" alt="Logo da Dogue Bakery" width="480" height="480" decoding="async">
 <div class="tag">Pedidos<br>personalizados</div>
 </div>
 </div>
@@ -379,10 +368,10 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/bolo-assado.jpg" alt="Bolo pet com cobertura rosa e verde e toppers" loading="lazy" width="392" height="390"><figcaption>Bolo com topper</figcaption></figure>
-<figure><img src="fotos/bolo-fazendinha.jpg" alt="Bolo pet com tema de fazendinha" loading="lazy" width="312" height="464"><figcaption>Cobertura total</figcaption></figure>
-<figure><img src="fotos/mini-bolo-caixa.jpg" alt="Mini bolo pet em caixa de acetato com laço vermelho" loading="lazy" width="529" height="528"><figcaption>Mini bolo na caixa</figcaption></figure>
-<figure><img src="fotos/kit-festa-mesa.jpg" alt="Bolo pet com chapeuzinho e brigadeiros" loading="lazy" width="364" height="464"><figcaption>Bolo e docinhos</figcaption></figure>
+<figure><img decoding="async" src="fotos/bolo-assado.webp" alt="Bolo pet com cobertura rosa e verde e toppers" loading="lazy" width="392" height="390"><figcaption>Bolo com topper</figcaption></figure>
+<figure><img decoding="async" src="fotos/bolo-fazendinha.webp" alt="Bolo pet com tema de fazendinha" loading="lazy" width="312" height="464"><figcaption>Cobertura total</figcaption></figure>
+<figure><img decoding="async" src="fotos/mini-bolo-caixa.webp" alt="Mini bolo pet em caixa de acetato com laço vermelho" loading="lazy" width="529" height="528"><figcaption>Mini bolo na caixa</figcaption></figure>
+<figure><img decoding="async" src="fotos/kit-festa-mesa.webp" alt="Bolo pet com chapeuzinho e brigadeiros" loading="lazy" width="364" height="464"><figcaption>Bolo e docinhos</figcaption></figure>
 </div>
 </div>
 
@@ -406,10 +395,10 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/bolo-revelacao.jpg" alt="Bolo revelação com topper Menino ou Menina" loading="lazy" width="431" height="433"><figcaption>Bolo revelação</figcaption></figure>
-<figure><img src="fotos/bolo-revelacao-corte.jpg" alt="Bolo revelação cortado, com recheio rosa" loading="lazy" width="431" height="434"><figcaption>Recheio revelação</figcaption></figure>
-<figure><img src="fotos/number-cake.jpg" alt="Number cake em formato de 2 e K com cobertura rosa" loading="lazy" width="393" height="394"><figcaption>Number cake</figcaption></figure>
-<figure><img src="fotos/tall-cake.jpg" alt="Tall cake lilás com letras AF" loading="lazy" width="381" height="379"><figcaption>Tall cake</figcaption></figure>
+<figure><img decoding="async" src="fotos/bolo-revelacao.webp" alt="Bolo revelação com topper Menino ou Menina" loading="lazy" width="431" height="433"><figcaption>Bolo revelação</figcaption></figure>
+<figure><img decoding="async" src="fotos/bolo-revelacao-corte.webp" alt="Bolo revelação cortado, com recheio rosa" loading="lazy" width="431" height="434"><figcaption>Recheio revelação</figcaption></figure>
+<figure><img decoding="async" src="fotos/number-cake.webp" alt="Number cake em formato de 2 e K com cobertura rosa" loading="lazy" width="393" height="394"><figcaption>Number cake</figcaption></figure>
+<figure><img decoding="async" src="fotos/tall-cake.webp" alt="Tall cake lilás com letras AF" loading="lazy" width="381" height="379"><figcaption>Tall cake</figcaption></figure>
 </div>
 </div>
 
@@ -443,10 +432,10 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/brigadeiro-au-au.jpg" alt="Brigadeiros Au-Au com crisps de arroz" loading="lazy" width="314" height="315"><figcaption>Brigadeiro Au-Au</figcaption></figure>
-<figure><img src="fotos/caoxinha.jpg" alt="Cãoxinhas sobre toalha xadrez" loading="lazy" width="270" height="270"><figcaption>Cãoxinha</figcaption></figure>
-<figure><img src="fotos/dogue-pizza.jpg" alt="Dogue Pizzas com tomate grape e ricota" loading="lazy" width="270" height="270"><figcaption>Dogue Pizza</figcaption></figure>
-<figure><img src="fotos/muffins.jpg" alt="Muffins pet com cobertura rosa" loading="lazy" width="314" height="314"><figcaption>Muffins</figcaption></figure>
+<figure><img decoding="async" src="fotos/brigadeiro-au-au.webp" alt="Brigadeiros Au-Au com crisps de arroz" loading="lazy" width="314" height="315"><figcaption>Brigadeiro Au-Au</figcaption></figure>
+<figure><img decoding="async" src="fotos/caoxinha.webp" alt="Cãoxinhas sobre toalha xadrez" loading="lazy" width="270" height="270"><figcaption>Cãoxinha</figcaption></figure>
+<figure><img decoding="async" src="fotos/dogue-pizza.webp" alt="Dogue Pizzas com tomate grape e ricota" loading="lazy" width="270" height="270"><figcaption>Dogue Pizza</figcaption></figure>
+<figure><img decoding="async" src="fotos/muffins.webp" alt="Muffins pet com cobertura rosa" loading="lazy" width="314" height="314"><figcaption>Muffins</figcaption></figure>
 </div>
 </div>
 
@@ -480,10 +469,10 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/puppuccino.jpg" alt="Puppuccino em copo da Dogue Bakery com crisps de carne" loading="lazy" width="363" height="363"><figcaption>Puppuccino</figcaption></figure>
-<figure><img src="fotos/donut-bart.jpg" alt="Donut pet com cobertura branca" loading="lazy" width="363" height="363"><figcaption>Donut</figcaption></figure>
-<figure><img src="fotos/suco-carne.jpg" alt="Garrafa de Dogue Up sabor carne" loading="lazy" width="381" height="381"><figcaption>Dogue Up carne</figcaption></figure>
-<figure><img src="fotos/suco-frango.jpg" alt="Garrafa de Dogue Up sabor frango" loading="lazy" width="377" height="378"><figcaption>Dogue Up frango</figcaption></figure>
+<figure><img decoding="async" src="fotos/puppuccino.webp" alt="Puppuccino em copo da Dogue Bakery com crisps de carne" loading="lazy" width="363" height="363"><figcaption>Puppuccino</figcaption></figure>
+<figure><img decoding="async" src="fotos/donut-bart.webp" alt="Donut pet com cobertura branca" loading="lazy" width="363" height="363"><figcaption>Donut</figcaption></figure>
+<figure><img decoding="async" src="fotos/suco-carne.webp" alt="Garrafa de Dogue Up sabor carne" loading="lazy" width="381" height="381"><figcaption>Dogue Up carne</figcaption></figure>
+<figure><img decoding="async" src="fotos/suco-frango.webp" alt="Garrafa de Dogue Up sabor frango" loading="lazy" width="377" height="378"><figcaption>Dogue Up frango</figcaption></figure>
 </div>
 </div>
 
@@ -513,10 +502,10 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/pate.jpg" alt="Patê pet em tigela turquesa" loading="lazy" width="472" height="472"><figcaption>Patê</figcaption></figure>
-<figure><img src="fotos/pate-sopa.jpg" alt="Patê pet com cenouras" loading="lazy" width="472" height="472"><figcaption>Patês 200 g</figcaption></figure>
-<figure><img src="fotos/nuggets.jpg" alt="Nuggets pet de frango" loading="lazy" width="272" height="271"><figcaption>Nuggets</figcaption></figure>
-<figure><img src="fotos/churros-pet.jpg" alt="Churros pet com patê" loading="lazy" width="270" height="270"><figcaption>Churros Pet</figcaption></figure>
+<figure><img decoding="async" src="fotos/pate.webp" alt="Patê pet em tigela turquesa" loading="lazy" width="472" height="472"><figcaption>Patê</figcaption></figure>
+<figure><img decoding="async" src="fotos/pate-sopa.webp" alt="Patê pet com cenouras" loading="lazy" width="472" height="472"><figcaption>Patês 200 g</figcaption></figure>
+<figure><img decoding="async" src="fotos/nuggets.webp" alt="Nuggets pet de frango" loading="lazy" width="272" height="271"><figcaption>Nuggets</figcaption></figure>
+<figure><img decoding="async" src="fotos/churros-pet.webp" alt="Churros pet com patê" loading="lazy" width="270" height="270"><figcaption>Churros Pet</figcaption></figure>
 </div>
 </div>
 
@@ -548,8 +537,8 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/biscoitos.jpg" alt="Biscoitos pet coloridos em formato de osso numa tigela" loading="lazy" width="503" height="503"><figcaption>Biscoitos coloridos</figcaption></figure>
-<figure><img src="fotos/lembrancinha-biscoito.jpg" alt="Biscoitos com nome do pet gravado e tag personalizada" loading="lazy" width="365" height="365"><figcaption>Com o nome do pet</figcaption></figure>
+<figure><img decoding="async" src="fotos/biscoitos.webp" alt="Biscoitos pet coloridos em formato de osso numa tigela" loading="lazy" width="503" height="503"><figcaption>Biscoitos coloridos</figcaption></figure>
+<figure><img decoding="async" src="fotos/lembrancinha-biscoito.webp" alt="Biscoitos com nome do pet gravado e tag personalizada" loading="lazy" width="365" height="365"><figcaption>Com o nome do pet</figcaption></figure>
 </div>
 </div>
 
@@ -583,15 +572,15 @@ html{scroll-behavior:auto}
 </div>
 </div>
 <div class="painel-fotos">
-<figure><img src="fotos/centro-de-mesa.jpg" alt="Centro de mesa com foto do pet" loading="lazy" width="281" height="294"><figcaption>Centro de mesa</figcaption></figure>
-<figure><img src="fotos/muffin-topper.jpg" alt="Muffin com forminha e topper decorativo" loading="lazy" width="315" height="316"><figcaption>Forminha e topper</figcaption></figure>
+<figure><img decoding="async" src="fotos/centro-de-mesa.webp" alt="Centro de mesa com foto do pet" loading="lazy" width="281" height="294"><figcaption>Centro de mesa</figcaption></figure>
+<figure><img decoding="async" src="fotos/muffin-topper.webp" alt="Muffin com forminha e topper decorativo" loading="lazy" width="315" height="316"><figcaption>Forminha e topper</figcaption></figure>
 </div>
 </div>
 </div>
 </section>
 
 <!-- Kit festa -->
-<section class="sec kits babado" id="kit-festa">
+<section class="sec kits" id="kit-festa">
 <div class="wrap">
 <div class="sec-head">
 <h2 class="h">Kit festa 2026</h2>
@@ -599,7 +588,7 @@ html{scroll-behavior:auto}
 </div>
 <div class="kit-grid">
 <article class="kit">
-<div class="kit-top"><img src="fotos/kit-individual.jpg" alt="" loading="lazy" width="258" height="450"><div><h3>Individual</h3><span class="pets">1 pet</span></div></div>
+<div class="kit-top"><img decoding="async" src="fotos/kit-individual.webp" alt="" loading="lazy" width="258" height="450"><div><h3>Individual</h3><span class="pets">1 pet</span></div></div>
 <div class="kit-body">
 <ul class="itens"><li>Bolo PP com topper personalizado</li><li>Chapeuzinho personalizado</li><li>3 brigadeiros Au-Au</li></ul>
 <div class="valores"><div><small>Bolo de patê</small><b>R$ 84</b></div><div><small>Bolo assado</small><b>R$ 92</b></div></div>
@@ -607,16 +596,16 @@ html{scroll-behavior:auto}
 </div>
 </article>
 <article class="kit gato">
-<div class="kit-top"><img src="fotos/kit-individual-2.jpg" alt="" loading="lazy" width="258" height="464"><div><h3>Individual gato</h3><span class="pets">1 gato</span></div></div>
+<div class="kit-top"><img decoding="async" src="fotos/kit-individual-2.webp" alt="" loading="lazy" width="258" height="464"><div><h3>Individual gato</h3><span class="pets">1 gato</span></div></div>
 <div class="kit-body">
 <ul class="itens"><li>Bolo PP de atum com topper personalizado</li><li>Chapeuzinho personalizado</li><li>3 cãoxinhas de frango</li></ul>
-<p class="nota" style="margin:0">Recheio de creme de cenoura, batata-doce ou beterraba.</p>
+<p class="nota">Recheio de creme de cenoura, batata-doce ou beterraba.</p>
 <div class="valores"><div><small>Bolo de atum</small><b>R$ 94</b></div></div>
 <a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero o Kit Individual Gato." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir este kit</a>
 </div>
 </article>
 <article class="kit">
-<div class="kit-top"><img src="fotos/muffins.jpg" alt="" loading="lazy" width="314" height="314"><div><h3>Melhores Aumigos</h3><span class="pets">4 pets</span></div></div>
+<div class="kit-top"><img decoding="async" src="fotos/muffins.webp" alt="" loading="lazy" width="314" height="314"><div><h3>Melhores Aumigos</h3><span class="pets">4 pets</span></div></div>
 <div class="kit-body">
 <ul class="itens"><li>Bolo PP com topper personalizado</li><li>Chapeuzinho personalizado</li><li>4 brigadeiros Au-Au</li><li>4 muffins ou 4 donuts</li></ul>
 <div class="valores"><div><small>Bolo de patê</small><b>R$ 119</b></div><div><small>Bolo assado</small><b>R$ 128</b></div></div>
@@ -624,7 +613,7 @@ html{scroll-behavior:auto}
 </div>
 </article>
 <article class="kit">
-<div class="kit-top"><img src="fotos/kit-matilha.jpg" alt="" loading="lazy" width="513" height="516"><div><h3>Matilha</h3><span class="pets">10 pets</span></div></div>
+<div class="kit-top"><img decoding="async" src="fotos/kit-matilha.webp" alt="" loading="lazy" width="513" height="516"><div><h3>Matilha</h3><span class="pets">10 pets</span></div></div>
 <div class="kit-body">
 <ul class="itens"><li>Bolo M com topper personalizado</li><li>Chapeuzinho personalizado</li><li>10 brigadeiros Au-Au</li><li>10 cãoxinhas ou 10 Dogue Pizzas</li></ul>
 <div class="valores"><div><small>Bolo de patê</small><b>R$ 162</b></div><div><small>Bolo assado</small><b>R$ 172</b></div></div>
@@ -632,7 +621,7 @@ html{scroll-behavior:auto}
 </div>
 </article>
 <article class="kit">
-<div class="kit-top"><img src="fotos/dogue-pizza.jpg" alt="" loading="lazy" width="270" height="270"><div><h3>Na Escolinha</h3><span class="pets">20 pets</span></div></div>
+<div class="kit-top"><img decoding="async" src="fotos/dogue-pizza.webp" alt="" loading="lazy" width="270" height="270"><div><h3>Na Escolinha</h3><span class="pets">20 pets</span></div></div>
 <div class="kit-body">
 <ul class="itens"><li>Bolo G com topper personalizado</li><li>Chapeuzinho personalizado</li><li>20 brigadeiros Au-Au</li><li>20 mini muffins</li><li>20 mini pizzas</li></ul>
 <div class="valores"><div><small>Bolo de patê</small><b>R$ 315</b></div><div><small>Bolo assado</small><b>R$ 320</b></div></div>
@@ -640,7 +629,7 @@ html{scroll-behavior:auto}
 </div>
 </article>
 <article class="kit">
-<div class="kit-top"><img src="fotos/lembrancinha-pirulito.jpg" alt="" loading="lazy" width="365" height="365"><div><h3>Lembrancinhas</h3><span class="pets">mínimo 10</span></div></div>
+<div class="kit-top"><img decoding="async" src="fotos/lembrancinha-pirulito.webp" alt="" loading="lazy" width="365" height="365"><div><h3>Lembrancinhas</h3><span class="pets">mínimo 10</span></div></div>
 <div class="kit-body">
 <ul class="itens"><li>Biscoito com o nome do pet e tag personalizada, pacote com 3</li><li>Pirulito de biscoito com tag personalizada, 1 sabor</li></ul>
 <div class="valores"><div><small>Cada unidade</small><b>R$ 6,50</b></div></div>
@@ -656,7 +645,7 @@ html{scroll-behavior:auto}
 </section>
 
 <!-- Como pedir -->
-<section class="sec passos babado" id="como-pedir">
+<section class="sec passos" id="como-pedir">
 <div class="wrap">
 <div class="sec-head"><h2 class="h">Como pedir</h2></div>
 <ol>
@@ -671,7 +660,7 @@ html{scroll-behavior:auto}
 <!-- Sobre -->
 <section class="sec sobre" id="sobre">
 <div class="wrap">
-<div class="foto"><img class="logo-mini" src="logo.png" alt="" loading="lazy" width="640" height="640"><span class="chip">[FOTO DAS SÓCIAS A CONFIRMAR]</span></div>
+<div class="foto"><img decoding="async" class="logo-mini" src="logo-480.webp" alt="" loading="lazy" width="480" height="480"><span class="chip">[FOTO DAS SÓCIAS A CONFIRMAR]</span></div>
 <div class="sobre-txt">
 <h2 class="h">Quem faz a <span class="y">Dogue</span></h2>
 <p>A Dogue Bakery é das sócias <strong>Bruna Pistore</strong> e <strong>Taís Ribeiro Pistore</strong>, em Caxias do Sul. Tudo é feito para pets: 100% natural, sem glúten, sem conservantes e sem corantes ou aromatizantes artificiais. Até as cores das coberturas vêm de ingredientes naturais.</p>
@@ -681,19 +670,19 @@ html{scroll-behavior:auto}
 </section>
 
 <!-- Instagram -->
-<section class="sec insta babado" id="instagram">
+<section class="sec insta" id="instagram">
 <div class="wrap">
 <div class="sec-head">
 <a class="handle" href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener">@doguebakery</a>
 <p class="lede">Bolos de aniversário, mesas de festa e novidades do cardápio aparecem primeiro no Instagram.</p>
 </div>
 <div class="insta-grid">
-<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/bolo-aniversario.jpg" alt="" loading="lazy" width="528" height="528"></a>
-<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/kit-matilha.jpg" alt="" loading="lazy" width="513" height="516"></a>
-<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/puppuccino.jpg" alt="" loading="lazy" width="363" height="363"></a>
-<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/bolo-revelacao.jpg" alt="" loading="lazy" width="431" height="433"></a>
-<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/donut-homer.jpg" alt="" loading="lazy" width="363" height="363"></a>
-<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/lam-beijinho.jpg" alt="" loading="lazy" width="314" height="314"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img decoding="async" src="fotos/bolo-aniversario.webp" alt="" loading="lazy" width="528" height="528"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img decoding="async" src="fotos/kit-matilha.webp" alt="" loading="lazy" width="513" height="516"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img decoding="async" src="fotos/puppuccino.webp" alt="" loading="lazy" width="363" height="363"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img decoding="async" src="fotos/bolo-revelacao.webp" alt="" loading="lazy" width="431" height="433"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img decoding="async" src="fotos/donut-homer.webp" alt="" loading="lazy" width="363" height="363"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img decoding="async" src="fotos/lam-beijinho.webp" alt="" loading="lazy" width="314" height="314"></a>
 </div>
 <div class="btns">
 <a class="btn btn-am" href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>Seguir no Instagram</a>
