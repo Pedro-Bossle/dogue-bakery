@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dogue Bakery · Confeitaria Pet em Caxias do Sul</title>
+<meta name="description" content="Bolos, docinhos, petiscos e kits de festa para cães e gatos. 100% natural, sem glúten, sem conservantes e sem corantes ou aromatizantes artificiais. Encomendas pelo WhatsApp (54) 99193-2316.">
+<meta name="theme-color" content="#FEC629">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dogue Bakery · Confeitaria Pet">
+<meta property="og:description" content="Bolos, docinhos e kits de festa para pets, em Caxias do Sul. Encomende pelo WhatsApp.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Dogue Bakery – Confeitaria Pet","description":"Confeitaria pet: bolos, docinhos, petiscos e kits de festa para cães e gatos. 100% natural e sem glúten.","image":"logo.png","logo":"logo.png","telephone":"+55 54 99193-2316","email":"doguebakery@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Rua Doutor Antônio Casagrande, 487","postalCode":"95013-070","addressLocality":"Caxias do Sul","addressRegion":"RS","addressCountry":"BR"},"areaServed":"Caxias do Sul e região","sameAs":["https://www.instagram.com/doguebakery/","https://www.facebook.com/doguebakery"]}</script>
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<style>
+:root{
+--amarelo:#FEC629;--amarelo-2:#FFC62A;--amarelo-cl:#FFE8A3;
+--vermelho:#EF4B43;--vermelho-esc:#B22D2F;
+--turquesa:#3A9995;--turquesa-cl:#33BDB1;
+--ceu:#CDE9F7;--ceu-2:#B7EDFF;
+--papel:#FFFBF0;--tinta:#2E3B40;--tinta-2:#5B6A70;
+--disp:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;
+--sans:"Figtree",system-ui,sans-serif;
+--sombra:3px 3px 0 var(--tinta);
+--r:22px;
+--safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{font-family:var(--sans);background:var(--papel);color:var(--tinta);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--turquesa);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.chip{display:inline-block;font:700 .74rem/1.2 var(--sans);border:1.5px dashed currentColor;border-radius:8px;padding:5px 9px;color:var(--vermelho-esc);background:rgba(255,255,255,.6)}
+
+/* Títulos com sombra dura, como o contorno do logo */
+.h{font:400 clamp(2.1rem,7vw,3.6rem)/1.02 var(--disp);letter-spacing:-.01em;color:#fff;text-shadow:var(--sombra);-webkit-text-stroke:1px var(--tinta);paint-order:stroke fill}
+.h.ink{color:var(--tinta);text-shadow:none;-webkit-text-stroke:0}
+.h .y{color:var(--amarelo)}
+.h .t{color:var(--turquesa-cl)}
+.h .r{color:var(--vermelho)}
+.lede{font-size:1.06rem;color:var(--tinta-2);max-width:56ch}
+.sec{padding:72px 0;position:relative}
+.sec-head{margin-bottom:32px;display:flex;flex-direction:column;gap:12px}
+
+/* Babado de forminha entre seções */
+.babado{position:relative}
+.babado::after{
+content:"";position:absolute;left:0;right:0;bottom:-17px;height:18px;z-index:2;pointer-events:none;
+background:radial-gradient(circle at 14px 0,var(--bab) 13px,transparent 13.5px) 0 0/28px 18px repeat-x;
+}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:2.5px solid var(--tinta);font:800 1rem/1 var(--sans);text-decoration:none;box-shadow:var(--sombra);transition:transform .12s,box-shadow .12s;cursor:pointer;white-space:nowrap}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--tinta)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--tinta)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--turquesa);color:#fff}
+.btn-am{background:var(--amarelo);color:var(--tinta)}
+.btn-br{background:#fff;color:var(--tinta)}
+
+/* Topo */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,251,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:2px solid var(--tinta)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:46px;height:46px}
+.brand b{font:400 1.25rem/1 var(--disp);letter-spacing:.01em}
+.brand small{display:block;font-size:.72rem;font-weight:700;color:var(--turquesa);margin-top:2px}
+.nav{display:none;gap:4px}
+.nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:8px 12px;border-radius:999px}
+.nav a:hover{background:var(--amarelo-cl)}
+.top .btn{min-height:42px;padding:0 16px;font-size:.9rem;box-shadow:2px 2px 0 var(--tinta)}
+.top .btn span{display:none}
+
+/* Hero */
+.hero{--bab:var(--ceu);background:var(--ceu);padding:36px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.hero .sol{display:none;position:absolute;border-radius:50%;background:var(--amarelo);z-index:0}
+.hero-art::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:var(--amarelo);z-index:-1}
+.hero .trilha{position:absolute;left:-20px;bottom:40px;width:340px;opacity:.7;z-index:0}
+.hero-txt{position:relative;z-index:1;display:flex;flex-direction:column;gap:18px}
+.hero h1{font-size:clamp(2.5rem,10.5vw,4.6rem)}
+.hero .lede{color:var(--tinta);font-weight:500}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;z-index:1;justify-self:center;width:min(380px,76vw);aspect-ratio:1;margin:28px 0 12px}
+.hero-art .bolo{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:4px solid var(--tinta);box-shadow:8px 8px 0 var(--vermelho)}
+.hero-art .bolo img{width:100%;height:100%;object-fit:cover}
+.hero-art .selo{position:absolute;left:-6%;bottom:-6%;width:46%;filter:drop-shadow(3px 4px 0 rgba(46,59,64,.35));animation:bob 5s ease-in-out infinite}
+.hero-art .tag{position:absolute;right:-4%;top:6%;background:var(--vermelho);color:#fff;font:400 1.05rem/1.05 var(--disp);padding:12px 14px;border-radius:16px;border:2.5px solid var(--tinta);transform:rotate(8deg);box-shadow:var(--sombra);text-align:center}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
+
+/* Selos */
+.selos{background:var(--tinta);color:#fff;padding:30px 0 26px}
+.selos ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.selos li{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.92rem;line-height:1.2}
+.selos li i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo);color:var(--tinta)}
+.selos li i svg{width:22px;height:22px}
+
+/* Cardápio */
+.cardapio{--bab:var(--papel)}
+.cardapio .h{color:var(--amarelo)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 12px;margin:0 -4px 8px;scrollbar-width:none;scroll-snap-type:x proximity}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--tinta);background:#fff;font:700 .92rem/1 var(--sans);color:var(--tinta);cursor:pointer;transition:background .15s}
+.tabs button:hover{background:var(--amarelo-cl)}
+.tabs button[aria-selected=true]{background:var(--tinta);color:var(--amarelo);box-shadow:2px 2px 0 var(--vermelho)}
+.no-js .tabs{display:none}
+.js .painel:not(.on){display:none}
+.no-js .painel{margin-bottom:40px}
+.painel{display:grid;gap:22px}
+.painel-fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.painel-fotos figure{position:relative;border-radius:18px;overflow:hidden;border:2.5px solid var(--tinta);background:#fff;aspect-ratio:1}
+.painel-fotos figure img{width:100%;height:100%;object-fit:cover}
+.painel-fotos figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.94);font-size:.74rem;font-weight:700;padding:3px 8px;border-radius:8px;border:1.5px solid var(--tinta)}
+.vitrine{background:#fff;border:2.5px solid var(--tinta);border-radius:var(--r);padding:20px 18px;box-shadow:6px 6px 0 var(--amarelo)}
+.vitrine + .vitrine{margin-top:18px}
+.vitrine h3{font:400 1.45rem/1.1 var(--disp);color:var(--vermelho);margin-bottom:4px}
+.vitrine .desc{font-size:.9rem;color:var(--tinta-2);margin-bottom:12px}
+.precos{list-style:none;display:flex;flex-direction:column}
+.precos li{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dashed rgba(46,59,64,.18)}
+.precos li:last-child{border-bottom:0}
+.precos .n{font-weight:700}
+.precos .n small{display:block;font-weight:500;color:var(--tinta-2);font-size:.84rem;line-height:1.35}
+.precos .pts{flex:1;min-width:16px;border-bottom:2px dotted rgba(46,59,64,.35);transform:translateY(-4px)}
+.precos .p{font-weight:800;color:var(--tinta);white-space:nowrap;font-variant-numeric:tabular-nums}
+.precos .p em{font-style:normal;font-weight:600;font-size:.8rem;color:var(--tinta-2)}
+.sabores{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.sabores span{font-size:.82rem;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--ceu);border:1.5px solid rgba(46,59,64,.25)}
+.nota{font-size:.82rem;color:var(--tinta-2);margin-top:12px;padding-left:12px;border-left:3px solid var(--amarelo)}
+.cores{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.cores i{width:22px;height:22px;border-radius:50%;border:2px solid var(--tinta)}
+.subt{font:800 .8rem/1 var(--sans);color:var(--turquesa);margin:16px 0 4px}
+
+/* Kit festa */
+.kits{--bab:var(--amarelo);background:var(--amarelo)}
+.kits .lede{color:var(--tinta)}
+.kit-grid{display:grid;gap:18px}
+.kit{position:relative;background:var(--papel);border:2.5px solid var(--tinta);border-radius:var(--r);overflow:hidden;box-shadow:6px 6px 0 var(--tinta);display:flex;flex-direction:column}
+.kit-top{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--ceu);border-bottom:2.5px solid var(--tinta)}
+.kit-top img{width:72px;height:72px;border-radius:16px;object-fit:cover;border:2px solid var(--tinta);flex:none;background:#fff}
+.kit-top h3{font:400 1.4rem/1.05 var(--disp)}
+.kit-top .pets{display:inline-block;margin-top:6px;font-size:.78rem;font-weight:800;color:#fff;background:var(--vermelho);border:1.5px solid var(--tinta);border-radius:999px;padding:3px 10px}
+.kit.gato .kit-top{background:#FFE0DE}
+.kit-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:14px;flex:1}
+.kit ul.itens{list-style:none;display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.95rem}
+.kit ul.itens li{display:flex;gap:8px;align-items:flex-start}
+.kit ul.itens li::before{content:"";flex:none;width:9px;height:9px;margin-top:8px;border-radius:50%;background:var(--turquesa);box-shadow:0 0 0 2px var(--tinta)}
+.kit .valores{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:auto}
+.kit .valores div{background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:8px 10px;text-align:center}
+.kit .valores small{display:block;font-size:.74rem;font-weight:700;color:var(--tinta-2)}
+.kit .valores b{font:400 1.35rem/1.1 var(--disp);color:var(--vermelho)}
+.kit .btn{min-height:46px;font-size:.92rem;box-shadow:2px 2px 0 var(--tinta)}
+.kit-notas{display:grid;gap:14px;margin-top:26px}
+.kit-notas .vitrine{box-shadow:6px 6px 0 var(--tinta)}
+
+/* Como pedir */
+.passos{--bab:var(--ceu);background:var(--ceu)}
+.passos ol{list-style:none;display:grid;gap:16px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:#fff;border:2.5px solid var(--tinta);border-radius:var(--r);padding:20px 18px 18px 74px;box-shadow:5px 5px 0 var(--turquesa)}
+.passos li::before{content:counter(p);position:absolute;left:16px;top:16px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo);border:2.5px solid var(--tinta);font:400 1.4rem/1 var(--disp)}
+.passos li h3{font-size:1.1rem;font-weight:800;margin-bottom:4px}
+.passos li p{color:var(--tinta-2);font-size:.95rem}
+.passos li strong{color:var(--tinta)}
+
+/* Sobre */
+.sobre .wrap{display:grid;gap:28px;align-items:center}
+.sobre .foto{position:relative;aspect-ratio:4/5;max-width:420px;border-radius:200px 200px var(--r) var(--r);border:3px dashed var(--tinta-2);background:repeating-linear-gradient(-45deg,#fff 0 12px,var(--ceu) 12px 24px);display:flex;align-items:flex-end;justify-content:center;padding:20px}
+.sobre .foto img.logo-mini{position:absolute;top:24px;left:50%;transform:translateX(-50%);width:58%}
+.sobre-txt{display:flex;flex-direction:column;gap:16px}
+.sobre-txt .h{color:var(--vermelho)}
+.sobre-txt p{font-size:1.04rem}
+.balao{position:relative;background:var(--tinta);color:#fff;border-radius:22px;padding:18px 20px;font:400 1.3rem/1.2 var(--disp);max-width:30ch}
+.balao::after{content:"";position:absolute;left:34px;bottom:-14px;border:14px solid transparent;border-top-color:var(--tinta);border-bottom:0}
+.balao span{color:var(--amarelo)}
+
+/* Instagram */
+.insta{--bab:var(--papel);background:#fff;border-block:2.5px solid var(--tinta)}
+.insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:22px}
+.insta-grid a{position:relative;aspect-ratio:1;overflow:hidden;border-radius:12px}
+.insta-grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.insta-grid a:hover img{transform:scale(1.05)}
+.insta .btns{display:flex;flex-wrap:wrap;gap:12px}
+.insta .handle{font:400 clamp(1.8rem,7vw,2.8rem)/1 var(--disp);color:var(--turquesa);text-decoration:none}
+
+/* Contato */
+.contato .wrap{display:grid;gap:18px}
+.ct{background:#fff;border:2.5px solid var(--tinta);border-radius:var(--r);padding:22px 20px;box-shadow:6px 6px 0 var(--vermelho)}
+.ct h3{font:400 1.4rem/1.1 var(--disp);margin-bottom:12px}
+.ct .linhas{display:flex;flex-direction:column}
+.ct .linhas > *{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(46,59,64,.2);text-decoration:none;font-weight:600}
+.ct .linhas > *:last-child{border-bottom:0}
+.ct .linhas span{color:var(--tinta-2);font-weight:500;text-align:right}
+.ct .linhas a:hover span{color:var(--turquesa)}
+.ct address{font-style:normal;font-size:1.05rem;font-weight:600;line-height:1.5}
+.ct .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ct .btn{min-height:46px;font-size:.92rem;box-shadow:2px 2px 0 var(--tinta)}
+.ct .obs{font-size:.88rem;color:var(--tinta-2);margin-top:12px}
+
+/* CTA final */
+.cta{background:var(--vermelho);color:#fff;text-align:center;padding:70px 0 80px;border-top:2.5px solid var(--tinta);overflow:hidden;position:relative}
+.cta .h{font-size:clamp(2.3rem,9vw,4.2rem);color:var(--amarelo)}
+.cta p{font-size:1.08rem;margin:14px auto 26px;max-width:44ch;font-weight:500}
+.cta .btn-wa{font-size:1.08rem;min-height:58px;padding:0 30px}
+.cta .num{display:block;margin-top:14px;font-weight:700;opacity:.9}
+
+footer{background:var(--tinta);color:rgba(255,255,255,.78);font-size:.85rem;padding:30px 0 calc(100px + var(--safe-b))}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer a{color:#fff}
+footer .chip{color:var(--amarelo);background:none;font-size:.72rem}
+footer .credit{opacity:.75}
+
+/* WhatsApp flutuante */
+.wa-float{position:fixed;right:16px;bottom:calc(16px + var(--safe-b));z-index:60;display:flex;align-items:center;gap:10px;background:var(--turquesa);color:#fff;text-decoration:none;border:2.5px solid var(--tinta);border-radius:999px;padding:8px 18px 8px 8px;box-shadow:var(--sombra);font-weight:800;font-size:.92rem}
+.wa-float i{width:40px;height:40px;border-radius:50%;background:#fff;color:#25A244;display:grid;place-items:center}
+.wa-float i svg{width:24px;height:24px}
+.wa-float small{display:block;font-weight:600;font-size:.74rem;opacity:.9}
+
+@media (max-width:639px){
+.wa-float{padding:6px;bottom:calc(14px + var(--safe-b));right:14px}
+.wa-float i{width:48px;height:48px}
+.wa-float i svg{width:28px;height:28px}
+.wa-float > span{display:none}
+}
+@media (min-width:640px){
+.selos ul{grid-template-columns:repeat(4,1fr)}
+.kit-grid{grid-template-columns:1fr 1fr}
+.painel-fotos{grid-template-columns:repeat(4,1fr)}
+.insta-grid{grid-template-columns:repeat(6,1fr)}
+.kit-notas{grid-template-columns:1fr 1fr}
+.passos ol{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+.wrap{width:min(1160px,100% - 64px)}
+.sec{padding:104px 0}
+.nav{display:flex}
+.top .btn span{display:inline}
+.hero{padding:56px 0 96px}
+.hero .wrap{grid-template-columns:1.15fr 1fr;gap:48px}
+.hero .sol{display:block;right:-140px;top:-160px;width:620px;aspect-ratio:1}
+.hero-art::before{display:none}
+.hero-art .selo{left:-12%}
+.hero-art{width:min(430px,100%)}
+.painel{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start}
+.painel-fotos{grid-template-columns:1fr 1fr;position:sticky;top:90px}
+.kit-grid{grid-template-columns:repeat(3,1fr)}
+.passos ol{grid-template-columns:repeat(4,1fr)}
+.sobre .wrap{grid-template-columns:.8fr 1.2fr;gap:56px}
+.contato .wrap{grid-template-columns:1.1fr 1fr}
+.wa-float{right:24px;bottom:24px}
+footer{padding-bottom:40px}
+footer .wrap{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3.2A12.8 12.8 0 0 0 4.9 22.4L3 29l6.8-1.8A12.8 12.8 0 1 0 16 3.2zm0 23.4c-2 0-4-.6-5.8-1.6l-.4-.2-4 1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.8-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.8.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.3c.2.2 2.2 3.4 5.4 4.7 2.7 1.1 3.2.9 3.8.8.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.5h-3c-3.3 0-4 2.4-4 4v2H8v3.4h2V21.5h4v-9.6h2.7l.4-3.4z"/></symbol>
+<symbol id="folha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7"/></symbol>
+<symbol id="trigo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21V8M12 12c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4zm0 0c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4zm0 5c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4zm0 0c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4zM12 8c0-2 0-3 0-5"/><path d="M4 4l16 16"/></g></symbol>
+<symbol id="frasco" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v4l-4 6v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6l-4-6V3"/><path d="M4 4l16 16"/></g></symbol>
+<symbol id="gota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M4 4l16 16"/></g></symbol>
+</defs>
+</svg>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#topo" aria-label="Dogue Bakery, início">
+<img src="logo.png" alt="" width="46" height="46">
+<span><b>Dogue Bakery</b><small>Confeitaria Pet</small></span>
+</a>
+<nav class="nav" aria-label="Seções">
+<a href="#cardapio">Cardáupio</a>
+<a href="#kit-festa">Kit festa</a>
+<a href="#como-pedir">Como pedir</a>
+<a href="#contato">Contato</a>
+</nav>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero fazer uma encomenda." target="_blank" rel="noopener" aria-label="Encomendar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg><span>Encomendar</span></a>
+</div>
+</header>
+
+<main id="topo">
+<!-- Hero -->
+<section class="hero babado">
+<div class="sol" aria-hidden="true"></div>
+<svg class="trilha" viewBox="0 0 340 120" aria-hidden="true"><path d="M2 110 C 80 20, 160 130, 230 50 S 320 10, 338 30" fill="none" stroke="#2E3B40" stroke-width="2.5" stroke-dasharray="8 9" stroke-linecap="round"/></svg>
+<div class="wrap">
+<div class="hero-txt">
+<h1 class="h">Festa boa tem <span class="y">bolo</span> que o <span class="t">pet</span> pode comer.</h1>
+<p class="lede">Confeitaria pet em Caxias do Sul. Bolos, docinhos, petiscos e kits de festa para cães e gatos, feitos com ingredientes naturais e sem glúten.</p>
+<div class="btns">
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero fazer uma encomenda." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar no WhatsApp</a>
+<a class="btn btn-br" href="#cardapio">Ver o cardáupio</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="bolo"><img src="fotos/bolo-aniversario.jpg" alt="Bolo pet de aniversário com cobertura colorida e topper personalizado de 11 anos" width="528" height="528" fetchpriority="high"></div>
+<img class="selo" src="logo.png" alt="Logo da Dogue Bakery" width="640" height="640">
+<div class="tag">Pedidos<br>personalizados</div>
+</div>
+</div>
+</section>
+
+<!-- Selos -->
+<section class="selos" aria-label="O que tem (e o que não tem) nos produtos">
+<div class="wrap">
+<ul>
+<li><i><svg aria-hidden="true"><use href="#folha"/></svg></i>100% natural</li>
+<li><i><svg aria-hidden="true"><use href="#trigo"/></svg></i>Sem glúten</li>
+<li><i><svg aria-hidden="true"><use href="#frasco"/></svg></i>Sem conservantes</li>
+<li><i><svg aria-hidden="true"><use href="#gota"/></svg></i>Sem corantes e aromatizantes artificiais</li>
+</ul>
+</div>
+</section>
+
+<!-- Cardápio -->
+<section class="sec cardapio" id="cardapio">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="h">O cardáupio 2026</h2>
+<p class="lede">Preços do cardápio 2026. Personalizados com nome, idade ou foto do pet precisam de pelo menos 3 dias úteis.</p>
+</div>
+
+<div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+<button role="tab" aria-selected="true" aria-controls="p-bolos" id="t-bolos">Bolos</button>
+<button role="tab" aria-selected="false" aria-controls="p-especiais" id="t-especiais">Bolos especiais</button>
+<button role="tab" aria-selected="false" aria-controls="p-petiscos" id="t-petiscos">Docinhos e petiscos</button>
+<button role="tab" aria-selected="false" aria-controls="p-cafe" id="t-cafe">Puppuccino, donuts e gelados</button>
+<button role="tab" aria-selected="false" aria-controls="p-congelados" id="t-congelados">Congelados e patês</button>
+<button role="tab" aria-selected="false" aria-controls="p-biscoitos" id="t-biscoitos">Biscoitos</button>
+<button role="tab" aria-selected="false" aria-controls="p-papelaria" id="t-papelaria">Papelaria e decoração</button>
+</div>
+
+<!-- Bolos -->
+<div class="painel on" id="p-bolos" role="tabpanel" aria-labelledby="t-bolos">
+<div>
+<div class="vitrine">
+<h3>Bolos de patê</h3>
+<p class="desc">Patê de carne feito artesanalmente, com creme de legume. Cobertura colorida com biscoitos ao redor ou cobertura total.</p>
+<ul class="precos">
+<li><span class="n">PP <small>8 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 52,00</span></li>
+<li><span class="n">PP de atum, para gatos <small>8 cm de diâmetro · atum com creme de um legume</small></span><span class="pts"></span><span class="p">R$ 58,00</span></li>
+<li><span class="n">P <small>11 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 58,00</span></li>
+<li><span class="n">M <small>14 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 70,00</span></li>
+<li><span class="n">G <small>18 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 90,00</span></li>
+</ul>
+<p class="subt">Sabores</p>
+<div class="sabores"><span>Carne com creme de cenoura</span><span>Carne com creme de batata-doce</span><span>Carne com creme de beterraba</span><span>Atum (gatos, só PP)</span></div>
+</div>
+<div class="vitrine">
+<h3>Bolos assados</h3>
+<p class="desc">Massa assada, com cobertura e biscoitos ao redor ou cobertura total.</p>
+<ul class="precos">
+<li><span class="n">PP <small>8 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 58,00</span></li>
+<li><span class="n">P <small>11 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 67,00</span></li>
+<li><span class="n">M <small>14 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 80,00</span></li>
+<li><span class="n">G <small>18 cm de diâmetro</small></span><span class="pts"></span><span class="p">R$ 93,00</span></li>
+</ul>
+<p class="subt">Sabores</p>
+<div class="sabores"><span>Banana, cenoura e mel</span><span>Maçã e coco</span><span>Chocolate (alfarroba) e morango</span><span>Peito de frango com cenoura</span></div>
+<p class="subt">Cores da cobertura</p>
+<div class="cores" aria-label="Branco, amarelo, laranja, vermelho, azul, marrom, verde, roxo, preto e rosa">
+<i style="background:#fff" title="Branco"></i><i style="background:#F7D44C" title="Amarelo"></i><i style="background:#F29A3F" title="Laranja"></i><i style="background:#D9463E" title="Vermelho"></i><i style="background:#5DA9DD" title="Azul"></i><i style="background:#7A4B2E" title="Marrom"></i><i style="background:#69B36A" title="Verde"></i><i style="background:#8D5FB5" title="Roxo"></i><i style="background:#2B2B2B" title="Preto"></i><i style="background:#F19AC0" title="Rosa"></i>
+</div>
+<p class="nota">Só usamos corantes naturais, então o tom da cobertura pode variar.</p>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/bolo-assado.jpg" alt="Bolo pet com cobertura rosa e verde e toppers" loading="lazy" width="392" height="390"><figcaption>Bolo com topper</figcaption></figure>
+<figure><img src="fotos/bolo-fazendinha.jpg" alt="Bolo pet com tema de fazendinha" loading="lazy" width="312" height="464"><figcaption>Cobertura total</figcaption></figure>
+<figure><img src="fotos/mini-bolo-caixa.jpg" alt="Mini bolo pet em caixa de acetato com laço vermelho" loading="lazy" width="529" height="528"><figcaption>Mini bolo na caixa</figcaption></figure>
+<figure><img src="fotos/kit-festa-mesa.jpg" alt="Bolo pet com chapeuzinho e brigadeiros" loading="lazy" width="364" height="464"><figcaption>Bolo e docinhos</figcaption></figure>
+</div>
+</div>
+
+<!-- Especiais -->
+<div class="painel" id="p-especiais" role="tabpanel" aria-labelledby="t-especiais">
+<div>
+<div class="vitrine">
+<h3>Bolos especiais</h3>
+<p class="desc">Sabores dos assados: banana, cenoura e mel · maçã e coco · chocolate (alfarroba) e morango · peito de frango com cenoura.</p>
+<ul class="precos">
+<li><span class="n">Mini bolo na caixa <small>Assado, recheio de batata-doce, topper “Feliz aniversário” e idade. Caixa de acetato com laço.</small></span><span class="pts"></span><span class="p">R$ 45,00</span></li>
+<li><span class="n">Bolo 2 andares, patê <small>Bolo P + bolo PP</small></span><span class="pts"></span><span class="p">R$ 87,00</span></li>
+<li><span class="n">Bolo 2 andares, assado <small>Bolo P + bolo PP</small></span><span class="pts"></span><span class="p">R$ 92,00</span></li>
+<li><span class="n">Gourmet cake, bolo alto <small>Assado, 17 cm de diâmetro e 10 cm de altura</small></span><span class="pts"></span><span class="p">R$ 140,00</span></li>
+<li><span class="n">Bolo revelação PP <small>Recheio de cream cheese pet rosa ou azul, topper incluso</small></span><span class="pts"></span><span class="p">R$ 80,00</span></li>
+<li><span class="n">Bolo revelação P</span><span class="pts"></span><span class="p">R$ 89,00</span></li>
+<li><span class="n">Number cake <small>Letra ou número de 15 cm, recheio de batata-doce e iogurte natural</small></span><span class="pts"></span><span class="p">R$ 60,00</span></li>
+<li><span class="n">Letra ou número adicional</span><span class="pts"></span><span class="p">R$ 21,00 <em>cada</em></span></li>
+<li><span class="n">Tall cake, bolo alto <small>10 cm de diâmetro e 10 cm de altura, recheio de batata-doce e iogurte natural</small></span><span class="pts"></span><span class="p">R$ 95,00</span></li>
+</ul>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/bolo-revelacao.jpg" alt="Bolo revelação com topper Menino ou Menina" loading="lazy" width="431" height="433"><figcaption>Bolo revelação</figcaption></figure>
+<figure><img src="fotos/bolo-revelacao-corte.jpg" alt="Bolo revelação cortado, com recheio rosa" loading="lazy" width="431" height="434"><figcaption>Recheio revelação</figcaption></figure>
+<figure><img src="fotos/number-cake.jpg" alt="Number cake em formato de 2 e K com cobertura rosa" loading="lazy" width="393" height="394"><figcaption>Number cake</figcaption></figure>
+<figure><img src="fotos/tall-cake.jpg" alt="Tall cake lilás com letras AF" loading="lazy" width="381" height="379"><figcaption>Tall cake</figcaption></figure>
+</div>
+</div>
+
+<!-- Docinhos e petiscos -->
+<div class="painel" id="p-petiscos" role="tabpanel" aria-labelledby="t-petiscos">
+<div>
+<div class="vitrine">
+<h3>Docinhos</h3>
+<ul class="precos">
+<li><span class="n">Lam-beijinho <small>Batata-doce, farinha de coco e coco ralado</small></span><span class="pts"></span><span class="p">R$ 3,90 <em>un.</em></span></li>
+<li><span class="n">Brigadeiro Au-Au <small>Batata-doce, alfarroba e crisps de arroz</small></span><span class="pts"></span><span class="p">R$ 3,90 <em>un.</em></span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Petiscos</h3>
+<ul class="precos">
+<li><span class="n">Cãoxinha <small>Frango, batata-doce e cenoura</small></span><span class="pts"></span><span class="p">R$ 5,50</span></li>
+<li><span class="n">Super Cãoxinha <small>Equivale a 4 cãoxinhas</small></span><span class="pts"></span><span class="p">R$ 14,00</span></li>
+<li><span class="n">Churros Pet <small>Massa de batata-doce com aveia, recheio de patê de carne</small></span><span class="pts"></span><span class="p">R$ 5,50</span></li>
+<li><span class="n">Dogue Pizza <small>Massa artesanal, molho especial, frango desfiado, tomate grape, ricota fresca e orégano</small></span><span class="pts"></span><span class="p">R$ 4,50</span></li>
+<li><span class="n">Nuggets Pet <small>Filé de peito de frango, cenoura, salsa e gengibre</small></span><span class="pts"></span><span class="p">R$ 7,00</span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Muffins</h3>
+<ul class="precos">
+<li><span class="n">Banana e aveia</span><span class="pts"></span><span class="p">R$ 12,00 <em>· 4 por R$ 42,00</em></span></li>
+<li><span class="n">Maçã com coco</span><span class="pts"></span><span class="p">R$ 12,00 <em>· 4 por R$ 42,00</em></span></li>
+<li><span class="n">Frango</span><span class="pts"></span><span class="p">R$ 12,00 <em>· 4 por R$ 42,00</em></span></li>
+</ul>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/brigadeiro-au-au.jpg" alt="Brigadeiros Au-Au com crisps de arroz" loading="lazy" width="314" height="315"><figcaption>Brigadeiro Au-Au</figcaption></figure>
+<figure><img src="fotos/caoxinha.jpg" alt="Cãoxinhas sobre toalha xadrez" loading="lazy" width="270" height="270"><figcaption>Cãoxinha</figcaption></figure>
+<figure><img src="fotos/dogue-pizza.jpg" alt="Dogue Pizzas com tomate grape e ricota" loading="lazy" width="270" height="270"><figcaption>Dogue Pizza</figcaption></figure>
+<figure><img src="fotos/muffins.jpg" alt="Muffins pet com cobertura rosa" loading="lazy" width="314" height="314"><figcaption>Muffins</figcaption></figure>
+</div>
+</div>
+
+<!-- Puppuccino, donuts e gelados -->
+<div class="painel" id="p-cafe" role="tabpanel" aria-labelledby="t-cafe">
+<div>
+<div class="vitrine">
+<h3>Puppuccino e donuts</h3>
+<ul class="precos">
+<li><span class="n">Puppuccino, cappuccino pet <small>Creme de abóbora, chantili pet e crisps de carne</small></span><span class="pts"></span><span class="p">R$ 11,00</span></li>
+<li><span class="n">Donut Bart Simpson <small>Banana com aveia</small></span><span class="pts"></span><span class="p">R$ 9,50</span></li>
+<li><span class="n">Donut Homer Simpson <small>Carne, cúrcuma e orégano</small></span><span class="pts"></span><span class="p">R$ 9,50</span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Dogue-lé, gelado pet</h3>
+<ul class="precos">
+<li><span class="n">Banutty <small>Iogurte natural, banana, pasta de amendoim e amendoim em pedaços</small></span><span class="pts"></span><span class="p">R$ 8,00</span></li>
+<li><span class="n">Tropical <small>Água de coco, banana, manga e morango</small></span><span class="pts"></span><span class="p">R$ 8,00</span></li>
+<li><span class="n">Power Dogue <small>Caldo de frango e abóbora</small></span><span class="pts"></span><span class="p">R$ 8,00</span></li>
+<li><span class="n">Lambeijinho <small>Iogurte natural e coco ralado</small></span><span class="pts"></span><span class="p">R$ 8,00</span></li>
+<li><span class="n">Meat Lover <small>Fígado de frango e orégano</small></span><span class="pts"></span><span class="p">R$ 8,00</span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Dogue Up, sucão pet</h3>
+<ul class="precos">
+<li><span class="n">Carne <small>Carne bovina e beterraba, 200 ml</small></span><span class="pts"></span><span class="p">R$ 13,00</span></li>
+<li><span class="n">Frango <small>Frango e cenoura, 200 ml</small></span><span class="pts"></span><span class="p">R$ 13,00</span></li>
+</ul>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/puppuccino.jpg" alt="Puppuccino em copo da Dogue Bakery com crisps de carne" loading="lazy" width="363" height="363"><figcaption>Puppuccino</figcaption></figure>
+<figure><img src="fotos/donut-bart.jpg" alt="Donut pet com cobertura branca" loading="lazy" width="363" height="363"><figcaption>Donut</figcaption></figure>
+<figure><img src="fotos/suco-carne.jpg" alt="Garrafa de Dogue Up sabor carne" loading="lazy" width="381" height="381"><figcaption>Dogue Up carne</figcaption></figure>
+<figure><img src="fotos/suco-frango.jpg" alt="Garrafa de Dogue Up sabor frango" loading="lazy" width="377" height="378"><figcaption>Dogue Up frango</figcaption></figure>
+</div>
+</div>
+
+<!-- Congelados e patês -->
+<div class="painel" id="p-congelados" role="tabpanel" aria-labelledby="t-congelados">
+<div>
+<div class="vitrine">
+<h3>Congelados para assar</h3>
+<ul class="precos">
+<li><span class="n">Cãoxinhas <small>Bandeja de 160 g, 9 unidades</small></span><span class="pts"></span><span class="p">R$ 33,00</span></li>
+<li><span class="n">Pizza pet <small>Bandeja de 120 g, 6 mini pizzas</small></span><span class="pts"></span><span class="p">R$ 21,50</span></li>
+<li><span class="n">Nuggets pet <small>Bandeja de 180 g, 6 unidades</small></span><span class="pts"></span><span class="p">R$ 37,00</span></li>
+<li><span class="n">Esfiha pet <small>Massa de batata com aveia, carne moída bovina e tomate grape · 70 g</small></span><span class="pts"></span><span class="p">R$ 11,00</span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Patês e sopa</h3>
+<p class="desc">Congelados, em embalagem de 200 g.</p>
+<ul class="precos">
+<li><span class="n">Carne com batata-doce, ervilhas e alecrim</span><span class="pts"></span><span class="p">R$ 12,30</span></li>
+<li><span class="n">Carne, cenoura e açafrão</span><span class="pts"></span><span class="p">R$ 12,30</span></li>
+<li><span class="n">Moela, abobrinha e arroz</span><span class="pts"></span><span class="p">R$ 13,00</span></li>
+<li><span class="n">Peito de frango, abóbora e manjericão</span><span class="pts"></span><span class="p">R$ 14,00</span></li>
+<li><span class="n">Lombo suíno e lentilha</span><span class="pts"></span><span class="p">R$ 14,00</span></li>
+<li><span class="n">Sopa <small>Frango, arroz, abobrinha, cenoura e batata-doce</small></span><span class="pts"></span><span class="p">R$ 13,00</span></li>
+</ul>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/pate.jpg" alt="Patê pet em tigela turquesa" loading="lazy" width="472" height="472"><figcaption>Patê</figcaption></figure>
+<figure><img src="fotos/pate-sopa.jpg" alt="Patê pet com cenouras" loading="lazy" width="472" height="472"><figcaption>Patês 200 g</figcaption></figure>
+<figure><img src="fotos/nuggets.jpg" alt="Nuggets pet de frango" loading="lazy" width="272" height="271"><figcaption>Nuggets</figcaption></figure>
+<figure><img src="fotos/churros-pet.jpg" alt="Churros pet com patê" loading="lazy" width="270" height="270"><figcaption>Churros Pet</figcaption></figure>
+</div>
+</div>
+
+<!-- Biscoitos -->
+<div class="painel" id="p-biscoitos" role="tabpanel" aria-labelledby="t-biscoitos">
+<div>
+<div class="vitrine">
+<h3>Biscoitos, 100 g</h3>
+<ul class="precos">
+<li><span class="n">Popeye <small>Spirulina verde e espinafre</small></span><span class="pts"></span><span class="p">R$ 22,50</span></li>
+<li><span class="n">Penélope <small>Beterraba orgânica e amora</small></span><span class="pts"></span><span class="p">R$ 22,50</span></li>
+<li><span class="n">Vira-lata Caramelo <small>Abóbora com coco</small></span><span class="pts"></span><span class="p">R$ 22,50</span></li>
+<li><span class="n">Scooby <small>Alfarroba e mel</small></span><span class="pts"></span><span class="p">R$ 22,50</span></li>
+<li><span class="n">Pluto <small>Cenoura, quinoa e linhaça</small></span><span class="pts"></span><span class="p">R$ 22,50</span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Biscoitos com o nome do pet</h3>
+<p class="desc">Tamanho padrão, um sabor à escolha. Mínimo de 20 unidades e 5 dias de antecedência.</p>
+<ul class="precos">
+<li><span class="n">De 20 a 99 unidades</span><span class="pts"></span><span class="p">R$ 1,65 <em>un.</em></span></li>
+<li><span class="n">100 unidades</span><span class="pts"></span><span class="p">R$ 1,45 <em>un.</em></span></li>
+<li><span class="n">150 unidades</span><span class="pts"></span><span class="p">R$ 1,25 <em>un.</em></span></li>
+<li><span class="n">200 unidades</span><span class="pts"></span><span class="p">R$ 1,10 <em>un.</em></span></li>
+</ul>
+<p class="subt">Cores e sabores</p>
+<div class="sabores"><span>Rosa: beterraba orgânica e amora</span><span>Azul: mirtilo e spirulina azul</span><span>Verde: espinafre e spirulina verde</span><span>Marrom: alfarroba e mel</span><span>Amarelo: batata-doce e açafrão</span><span>Laranja: abóbora com coco</span><span>Lilás: batata-doce roxa e hortelã</span></div>
+<p class="nota">Amarelo, laranja, azul e lilás são só para lembrancinhas e decoração de bolos.</p>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/biscoitos.jpg" alt="Biscoitos pet coloridos em formato de osso numa tigela" loading="lazy" width="503" height="503"><figcaption>Biscoitos coloridos</figcaption></figure>
+<figure><img src="fotos/lembrancinha-biscoito.jpg" alt="Biscoitos com nome do pet gravado e tag personalizada" loading="lazy" width="365" height="365"><figcaption>Com o nome do pet</figcaption></figure>
+</div>
+</div>
+
+<!-- Papelaria -->
+<div class="painel" id="p-papelaria" role="tabpanel" aria-labelledby="t-papelaria">
+<div>
+<div class="vitrine">
+<h3>Papelaria personalizada</h3>
+<ul class="precos">
+<li><span class="n">Topper de bolo <small>Nome, idade, foto e tema da festa</small></span><span class="pts"></span><span class="p">R$ 21,00</span></li>
+<li><span class="n">Topper de bolo 3D</span><span class="pts"></span><span class="p">R$ 40,00</span></li>
+<li><span class="n">Topper de muffins <small>3 elementos</small></span><span class="pts"></span><span class="p">R$ 10,00</span></li>
+<li><span class="n">Topper de docinhos <small>15 unidades</small></span><span class="pts"></span><span class="p">R$ 23,00</span></li>
+<li><span class="n">Chapeuzinho personalizado</span><span class="pts"></span><span class="p">R$ 15,00</span></li>
+<li><span class="n">Chapeuzinho só com a idade</span><span class="pts"></span><span class="p">R$ 13,00</span></li>
+</ul>
+</div>
+<div class="vitrine">
+<h3>Decoração da mesa</h3>
+<ul class="precos">
+<li><span class="n">Toalha de mesa <small>130 × 100 cm, TNT em cores lisas</small></span><span class="pts"></span><span class="p">R$ 10,00</span></li>
+<li><span class="n">Centro de mesa personalizado</span><span class="pts"></span><span class="p">R$ 9,50</span></li>
+<li><span class="n">Centro de mesa com 2 suportes</span><span class="pts"></span><span class="p">R$ 16,00</span></li>
+<li><span class="n">Topper para doces ou muffins <small>Até 15 unidades</small></span><span class="pts"></span><span class="p">R$ 21,00</span></li>
+<li><span class="n">Letreiro de parede <small>Até 14 letras; cada letra a mais, R$ 2,00</small></span><span class="pts"></span><span class="p">R$ 35,00</span></li>
+<li><span class="n">Letra decorativa caixa 3D <small>12 × 13 cm</small></span><span class="pts"></span><span class="p">R$ 17,00 <em>cada</em></span></li>
+<li><span class="n">Cestinha decorativa <small>7 × 7 cm</small></span><span class="pts"></span><span class="p">R$ 10,00</span></li>
+<li><span class="n">Vela</span><span class="pts"></span><span class="p">R$ 7,00 <em>cada</em></span></li>
+</ul>
+<p class="nota">Papelaria personalizada: pelo menos 3 dias úteis de antecedência.</p>
+</div>
+</div>
+<div class="painel-fotos">
+<figure><img src="fotos/centro-de-mesa.jpg" alt="Centro de mesa com foto do pet" loading="lazy" width="281" height="294"><figcaption>Centro de mesa</figcaption></figure>
+<figure><img src="fotos/muffin-topper.jpg" alt="Muffin com forminha e topper decorativo" loading="lazy" width="315" height="316"><figcaption>Forminha e topper</figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Kit festa -->
+<section class="sec kits babado" id="kit-festa">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="h">Kit festa 2026</h2>
+<p class="lede">Da festinha só do aniversariante à turma da creche inteira. Todo kit vem com topper personalizado e chapeuzinho.</p>
+</div>
+<div class="kit-grid">
+<article class="kit">
+<div class="kit-top"><img src="fotos/kit-individual.jpg" alt="" loading="lazy" width="258" height="450"><div><h3>Individual</h3><span class="pets">1 pet</span></div></div>
+<div class="kit-body">
+<ul class="itens"><li>Bolo PP com topper personalizado</li><li>Chapeuzinho personalizado</li><li>3 brigadeiros Au-Au</li></ul>
+<div class="valores"><div><small>Bolo de patê</small><b>R$ 84</b></div><div><small>Bolo assado</small><b>R$ 92</b></div></div>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero o Kit Individual (1 pet)." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir este kit</a>
+</div>
+</article>
+<article class="kit gato">
+<div class="kit-top"><img src="fotos/kit-individual-2.jpg" alt="" loading="lazy" width="258" height="464"><div><h3>Individual gato</h3><span class="pets">1 gato</span></div></div>
+<div class="kit-body">
+<ul class="itens"><li>Bolo PP de atum com topper personalizado</li><li>Chapeuzinho personalizado</li><li>3 cãoxinhas de frango</li></ul>
+<p class="nota" style="margin:0">Recheio de creme de cenoura, batata-doce ou beterraba.</p>
+<div class="valores"><div><small>Bolo de atum</small><b>R$ 94</b></div></div>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero o Kit Individual Gato." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir este kit</a>
+</div>
+</article>
+<article class="kit">
+<div class="kit-top"><img src="fotos/muffins.jpg" alt="" loading="lazy" width="314" height="314"><div><h3>Melhores Aumigos</h3><span class="pets">4 pets</span></div></div>
+<div class="kit-body">
+<ul class="itens"><li>Bolo PP com topper personalizado</li><li>Chapeuzinho personalizado</li><li>4 brigadeiros Au-Au</li><li>4 muffins ou 4 donuts</li></ul>
+<div class="valores"><div><small>Bolo de patê</small><b>R$ 119</b></div><div><small>Bolo assado</small><b>R$ 128</b></div></div>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero o Kit Melhores Aumigos (4 pets)." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir este kit</a>
+</div>
+</article>
+<article class="kit">
+<div class="kit-top"><img src="fotos/kit-matilha.jpg" alt="" loading="lazy" width="513" height="516"><div><h3>Matilha</h3><span class="pets">10 pets</span></div></div>
+<div class="kit-body">
+<ul class="itens"><li>Bolo M com topper personalizado</li><li>Chapeuzinho personalizado</li><li>10 brigadeiros Au-Au</li><li>10 cãoxinhas ou 10 Dogue Pizzas</li></ul>
+<div class="valores"><div><small>Bolo de patê</small><b>R$ 162</b></div><div><small>Bolo assado</small><b>R$ 172</b></div></div>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero o Kit Matilha (10 pets)." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir este kit</a>
+</div>
+</article>
+<article class="kit">
+<div class="kit-top"><img src="fotos/dogue-pizza.jpg" alt="" loading="lazy" width="270" height="270"><div><h3>Na Escolinha</h3><span class="pets">20 pets</span></div></div>
+<div class="kit-body">
+<ul class="itens"><li>Bolo G com topper personalizado</li><li>Chapeuzinho personalizado</li><li>20 brigadeiros Au-Au</li><li>20 mini muffins</li><li>20 mini pizzas</li></ul>
+<div class="valores"><div><small>Bolo de patê</small><b>R$ 315</b></div><div><small>Bolo assado</small><b>R$ 320</b></div></div>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero o Kit Na Escolinha (20 pets)." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir este kit</a>
+</div>
+</article>
+<article class="kit">
+<div class="kit-top"><img src="fotos/lembrancinha-pirulito.jpg" alt="" loading="lazy" width="365" height="365"><div><h3>Lembrancinhas</h3><span class="pets">mínimo 10</span></div></div>
+<div class="kit-body">
+<ul class="itens"><li>Biscoito com o nome do pet e tag personalizada, pacote com 3</li><li>Pirulito de biscoito com tag personalizada, 1 sabor</li></ul>
+<div class="valores"><div><small>Cada unidade</small><b>R$ 6,50</b></div></div>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero lembrancinhas personalizadas." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir lembrancinhas</a>
+</div>
+</article>
+</div>
+<div class="kit-notas">
+<div class="vitrine"><h3>Em todos os kits</h3><ul class="precos"><li><span class="n">Cobertura total ou cobertura com biscoitos ao redor, à sua escolha</span></li><li><span class="n">Topper de bolo normal incluso</span></li><li><span class="n">Topper 3D ou papelaria diferenciada: consulte valor e viabilidade</span></li></ul></div>
+<div class="vitrine"><h3>Sabores do bolo</h3><p class="subt" style="margin-top:4px">Patê</p><div class="sabores"><span>Carne com creme de cenoura</span><span>Carne com creme de batata-doce</span><span>Carne com creme de beterraba</span></div><p class="subt">Assado</p><div class="sabores"><span>Banana, cenoura e mel</span><span>Maçã e coco</span><span>Chocolate (alfarroba) e morango</span><span>Peito de frango com cenoura</span></div></div>
+</div>
+</div>
+</section>
+
+<!-- Como pedir -->
+<section class="sec passos babado" id="como-pedir">
+<div class="wrap">
+<div class="sec-head"><h2 class="h">Como pedir</h2></div>
+<ol>
+<li><h3>Escolha</h3><p>Monte o pedido pelo cardáupio ou escolha um kit festa.</p></li>
+<li><h3>Chame no WhatsApp</h3><p>Mande o pedido para <strong>(54) 99193-2316</strong>. Para personalizar, envie nome, idade e foto do pet.</p></li>
+<li><h3>Antecedência</h3><p>Bolos e personalizados: <strong>pelo menos 3 dias úteis</strong>. Biscoitos com nome: 5 dias. Com menos prazo, depende de horário livre para entrega.</p></li>
+<li><h3>Entrega</h3><p>Confeitaria e kits festa: <strong>Caxias do Sul e região</strong>. Biscoitos também vão para outras cidades do Brasil.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- Sobre -->
+<section class="sec sobre" id="sobre">
+<div class="wrap">
+<div class="foto"><img class="logo-mini" src="logo.png" alt="" loading="lazy" width="640" height="640"><span class="chip">[FOTO DAS SÓCIAS A CONFIRMAR]</span></div>
+<div class="sobre-txt">
+<h2 class="h">Quem faz a <span class="y">Dogue</span></h2>
+<p>A Dogue Bakery é das sócias <strong>Bruna Pistore</strong> e <strong>Taís Ribeiro Pistore</strong>, em Caxias do Sul. Tudo é feito para pets: 100% natural, sem glúten, sem conservantes e sem corantes ou aromatizantes artificiais. Até as cores das coberturas vêm de ingredientes naturais.</p>
+<p class="balao">Humanos são bem-vindos, <span>desde que acompanhados de um pet responsável.</span></p>
+</div>
+</div>
+</section>
+
+<!-- Instagram -->
+<section class="sec insta babado" id="instagram">
+<div class="wrap">
+<div class="sec-head">
+<a class="handle" href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener">@doguebakery</a>
+<p class="lede">Bolos de aniversário, mesas de festa e novidades do cardápio aparecem primeiro no Instagram.</p>
+</div>
+<div class="insta-grid">
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/bolo-aniversario.jpg" alt="" loading="lazy" width="528" height="528"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/kit-matilha.jpg" alt="" loading="lazy" width="513" height="516"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/puppuccino.jpg" alt="" loading="lazy" width="363" height="363"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/bolo-revelacao.jpg" alt="" loading="lazy" width="431" height="433"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/donut-homer.jpg" alt="" loading="lazy" width="363" height="363"></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="fotos/lam-beijinho.jpg" alt="" loading="lazy" width="314" height="314"></a>
+</div>
+<div class="btns">
+<a class="btn btn-am" href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>Seguir no Instagram</a>
+<a class="btn btn-br" href="https://www.facebook.com/doguebakery" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
+</div>
+</div>
+</section>
+
+<!-- Contato -->
+<section class="sec contato" id="contato">
+<div class="wrap">
+<div class="ct">
+<h3>Onde fica</h3>
+<address>Rua Doutor Antônio Casagrande, 487<br><span class="chip">[bairro a confirmar]</span><br>CEP 95013-070 · Caxias do Sul/RS</address>
+<p class="obs">Horário de atendimento: <span class="chip">[HORÁRIO A CONFIRMAR]</span></p>
+<div class="acoes">
+<a class="btn btn-br" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Doutor+Ant%C3%B4nio+Casagrande%2C+487%2C+Caxias+do+Sul%2C+RS%2C+95013-070" target="_blank" rel="noopener">Como chegar</a>
+</div>
+</div>
+<div class="ct">
+<h3>Fale com a Dogue</h3>
+<div class="linhas">
+<a href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery!" target="_blank" rel="noopener">WhatsApp <span>(54) 99193-2316</span></a>
+<a href="mailto:doguebakery@gmail.com">E-mail <span>doguebakery@gmail.com</span></a>
+<a href="https://www.instagram.com/doguebakery/" target="_blank" rel="noopener">Instagram <span>@doguebakery</span></a>
+<a href="https://www.facebook.com/doguebakery" target="_blank" rel="noopener">Facebook <span>/doguebakery</span></a>
+<div>iFood <span class="chip">[iFood a confirmar]</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CTA final -->
+<section class="cta">
+<div class="wrap">
+<h2 class="h">Tem aniversário chegando?</h2>
+<p>Conte o nome, a idade e o tamanho da turma. A Dogue monta o bolo e a festa.</p>
+<a class="btn btn-wa" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Tem aniversário chegando aqui e quero encomendar." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar no WhatsApp</a>
+<span class="num">(54) 99193-2316</span>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p>© Dogue Bakery · Confeitaria Pet · Caxias do Sul/RS · <span class="chip">[CNPJ atual a confirmar]</span></p>
+<p class="credit">Esboço por Dev Bossle · <a href="https://devbossle.com.br" target="_blank" rel="noopener">devbossle.com.br</a></p>
+</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5554991932316" data-msg="Oi, Dogue Bakery! Quero fazer uma encomenda." target="_blank" rel="noopener" aria-label="Encomendar pelo WhatsApp (54) 99193-2316"><i><svg aria-hidden="true"><use href="#wa"/></svg></i><span>Encomendar<small>(54) 99193-2316</small></span></a>
+
+<script>
+// Mensagem pronta nos links do WhatsApp
+document.querySelectorAll('a[data-msg]').forEach(a => {
+a.href = 'https://wa.me/5554991932316?text=' + encodeURIComponent(a.dataset.msg);
+});
+
+// Abas do cardápio (teclado: setas, Home e End)
+const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+function abrir(tab, foco) {
+tabs.forEach(t => {
+const on = t === tab;
+t.setAttribute('aria-selected', on);
+t.tabIndex = on ? 0 : -1;
+document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on', on);
+});
+tab.scrollIntoView({block: 'nearest', inline: 'nearest', behavior: 'smooth'});
+if (foco) tab.focus();
+}
+tabs.forEach((t, i) => {
+t.tabIndex = t.getAttribute('aria-selected') === 'true' ? 0 : -1;
+t.addEventListener('click', () => abrir(t));
+t.addEventListener('keydown', e => {
+const k = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1}[e.key];
+if (k === undefined) return;
+e.preventDefault();
+abrir(tabs[(k + tabs.length) % tabs.length], true);
+});
+});
+</script>
+</body>
+</html>
